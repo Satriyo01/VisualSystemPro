@@ -73,7 +73,7 @@ const REASONS = [
 const EVENT_TESTIMONIALS = [
   { title: "Pementasan Seni Indoor", location: "Event Indoor", image: `${import.meta.env.BASE_URL}instalasi2.jpeg`, desc: "Instalasi perangkat visual elegan untuk pementasan seni indoor." },
   { title: "Gathering Indoor", location: "Corporate Event", image: `${import.meta.env.BASE_URL}instalasi.jpeg`, desc: "Setup LED Screen untuk acara gathering eksklusif di dalam ruangan." },
-  { title: "Konser Soekarno Fest", location: "Stadion Patriot Bekasi", image: `${import.meta.env.BASE_URL}testi p39-konser.jpeg`, desc: "Support LED Screen P3.9 Outdoor untuk panggung utama berskala stadion." },
+  { title: "Konser Soekarno Fest", location: "Stadion Patriot Bekasi", image: `${import.meta.env.BASE_URL}testi-p39-konser.jpeg`, desc: "Support LED Screen P3.9 Outdoor untuk panggung utama berskala stadion." },
   { title: "Acara Outdoor Panggung 3x10 (30SQM)", location: "Event Outdoor", image: `${import.meta.env.BASE_URL}p39out-testi.jpeg`, desc: "Support instalasi LED Screen P3.9 Outdoor yang tahan terhadap kondisi cuaca." },
   { title: "Pertamina Training and Consulting", location: "Acara Rapat", image: `${import.meta.env.BASE_URL}p26-testi.jpeg`, desc: "Instalasi LED Videotron P2.6 Size 4x2 meter untuk visual rapat yang tajam dan jelas." },
 ];
