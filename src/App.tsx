@@ -10,10 +10,6 @@ const NAV_LINKS = [
   { label: "Kontak", href: "#footer" },
 ];
 
-const getAsset = (path: string) => {
-  return new URL(`../public/${path}`, import.meta.url).href;
-};
-
 const EQUIPMENT = [
   {
     id: "led-p26",
@@ -28,7 +24,7 @@ const EQUIPMENT = [
     name: "LED Videotron P2.9",
     category: "Video",
     desc: "Outdoor High Definition. Menawarkan kecerahan tinggi dan ketahanan untuk berbagai kondisi event outdoor.",
-    images: [`${import.meta.env.BASE_URL}led-p29-outdoor.jpeg`],
+    images: [`${import.meta.env.BASE_URL}led-p29-outdor.jpeg`],
     pricing: [{ duration: "Sewa Harian per m²", price: "Hubungi Kami", desc: "Outdoor High Definition." }]
   },
   {
@@ -36,7 +32,7 @@ const EQUIPMENT = [
     name: "LED Videotron P3.9 Outdoor",
     category: "Video",
     desc: "Solusi layar tangguh untuk event panggung besar, festival, dan konser di luar ruangan yang tahan segala cuaca.",
-    images: [`${import.meta.env.BASE_URL}led-p39-outdoor.jpeg`],
+    images: [`${import.meta.env.BASE_URL}led-p39-outdor.jpeg`],
     pricing: [{ duration: "Sewa Harian per m²", price: "Hubungi Kami", desc: "Tahan panas dan hujan, visibilitas tinggi." }]
   },
   {
@@ -77,7 +73,7 @@ const REASONS = [
 const EVENT_TESTIMONIALS = [
   { title: "Pementasan Seni Indoor", location: "Event Indoor", image: `${import.meta.env.BASE_URL}instalasi2.jpeg`, desc: "Instalasi perangkat visual elegan untuk pementasan seni indoor." },
   { title: "Gathering Indoor", location: "Corporate Event", image: `${import.meta.env.BASE_URL}instalasi.jpeg`, desc: "Setup LED Screen untuk acara gathering eksklusif di dalam ruangan." },
-  { title: "Konser Soekarno Fest", location: "Stadion Patriot Bekasi", image: `${import.meta.env.BASE_URL}testi-p39-konser.jpeg`, desc: "Support LED Screen P3.9 Outdoor untuk panggung utama berskala stadion." },
+  { title: "Konser Soekarno Fest", location: "Stadion Patriot Bekasi", image: `${import.meta.env.BASE_URL}testi p39-konser.jpeg`, desc: "Support LED Screen P3.9 Outdoor untuk panggung utama berskala stadion." },
   { title: "Acara Outdoor Panggung 3x10 (30SQM)", location: "Event Outdoor", image: `${import.meta.env.BASE_URL}p39out-testi.jpeg`, desc: "Support instalasi LED Screen P3.9 Outdoor yang tahan terhadap kondisi cuaca." },
   { title: "Pertamina Training and Consulting", location: "Acara Rapat", image: `${import.meta.env.BASE_URL}p26-testi.jpeg`, desc: "Instalasi LED Videotron P2.6 Size 4x2 meter untuk visual rapat yang tajam dan jelas." },
 ];
@@ -494,6 +490,43 @@ export default function App() {
             </div>
           ))}
         </div>
+
+        {/* ─── PANDUAN INFORMASI INSTALASI LED (DI LUAR SLIDER) ─── */}
+        <div className="max-w-7xl mx-auto px-6 mt-20">
+          <div className="bg-gradient-to-br from-slate-900 via-[#0B0B2A] to-blue-950 rounded-[3rem] p-8 md:p-14 shadow-2xl border border-white/10 relative overflow-hidden">
+            <div className="absolute top-0 right-0 w-96 h-96 bg-blue-600/20 rounded-full blur-3xl pointer-events-none"></div>
+            
+            <div className="grid lg:grid-cols-2 gap-10 items-center relative z-10">
+              <div>
+                <span className="inline-block px-4 py-1.5 rounded-full text-xs font-bold mb-4 bg-blue-500/30 text-blue-300 border border-blue-400/30">
+                  Panduan Teknis
+                </span>
+                <h3 className="text-3xl md:text-4xl font-black text-white mb-4" style={{ fontFamily: "var(--font-display)" }}>
+                  Panduan Informasi Instalasi LED
+                </h3>
+                <p className="text-slate-300 text-lg leading-relaxed mb-8">
+                  Referensi lengkap mengenai spesifikasi ukuran, pixel pitch, serta klasifikasi penggunaan indoor & outdoor untuk kebutuhan event Anda.
+                </p>
+                <a
+                  href="https://wa.me/6285591157053"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-block px-8 py-4 rounded-2xl font-bold text-sm text-white transition-all shadow-lg bg-blue-600 hover:bg-blue-500 hover:-translate-y-0.5"
+                >
+                  Konsultasikan Kebutuhan LED Anda
+                </a>
+              </div>
+              
+              <div className="relative rounded-2xl overflow-hidden shadow-xl border-2 border-white/20 bg-slate-900 group">
+                <img 
+                  src={`${import.meta.env.BASE_URL}instalation.jpeg`} 
+                  alt="Panduan Informasi Instalasi LED" 
+                  className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
       </section>
 
       {/* ─── VIDEO PROMO ─── */}
@@ -510,7 +543,7 @@ export default function App() {
           </p>
           <div className="relative rounded-[2rem] overflow-hidden shadow-[0_20px_50px_-10px_rgba(0,0,0,0.3)] bg-gray-900 aspect-video max-w-4xl mx-auto border-4 border-white/50">
             <video controls className="w-full h-full object-cover">
-              <source src={`${import.meta.env.BASE_URL}video-compro.mp4`} type="video/mp4" />
+              <source src={`${import.meta.env.BASE_URL}Video-compro.mp4`} type="video/mp4" />
               Browser Anda tidak mendukung tag video.
             </video>
           </div>
@@ -531,33 +564,38 @@ export default function App() {
               Bukti nyata dari komitmen kami. Berikut adalah tangkapan layar langsung dari berbagai instalasi perangkat visual kami di venue klien.
             </p>
           </div>
-          <div className="grid gap-10 md:grid-cols-2 lg:grid-cols-3">
-            {EVENT_TESTIMONIALS.map((item, idx) => (
-              <div 
-                key={idx}
-                className="rounded-3xl overflow-hidden shadow-[0_10px_30px_-10px_rgba(0,0,0,0.1)] bg-white flex flex-col group transition-all duration-500 hover:shadow-[0_20px_40px_-15px_rgba(43,76,219,0.3)] hover:-translate-y-2 border border-slate-100"
-              >
-                <div className="relative h-64 overflow-hidden bg-gray-900">
-                  <img 
-                    src={item.image} 
-                    alt={item.title} 
-                    className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
-                  />
-                  <div className="absolute inset-0 bg-gradient-to-t from-slate-900/80 via-transparent to-transparent opacity-90 transition-opacity group-hover:opacity-100" />
-                  <span className="absolute bottom-4 left-5 text-xs font-bold px-3 py-1.5 rounded-full bg-blue-600/90 backdrop-blur-sm text-white border border-white/20">
-                    {item.location}
-                  </span>
-                </div>
-                <div className="p-7 flex flex-col justify-between flex-1">
-                  <div>
-                    <h3 className="font-bold text-xl text-slate-800 mb-3" style={{ fontFamily: "var(--font-display)" }}>
-                      {item.title}
-                    </h3>
-                    <p className="text-slate-500 text-sm leading-relaxed font-medium">{item.desc}</p>
+          <div className="grid gap-10 md:grid-cols-2 lg:grid-cols-6 justify-center">
+            {EVENT_TESTIMONIALS.map((item, idx) => {
+              const isCenteredLastRow = idx >= 3;
+              return (
+                <div 
+                  key={idx}
+                  className={`rounded-3xl overflow-hidden shadow-[0_10px_30px_-10px_rgba(0,0,0,0.1)] bg-white flex flex-col group transition-all duration-500 hover:shadow-[0_20px_40px_-15px_rgba(43,76,219,0.3)] hover:-translate-y-2 border border-slate-100 ${
+                    isCenteredLastRow ? "lg:col-span-3 md:col-span-1" : "lg:col-span-2 md:col-span-1"
+                  }`}
+                >
+                  <div className="relative h-64 overflow-hidden bg-gray-900">
+                    <img 
+                      src={item.image} 
+                      alt={item.title} 
+                      className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+                    />
+                    <div className="absolute inset-0 bg-gradient-to-t from-slate-900/80 via-transparent to-transparent opacity-90 transition-opacity group-hover:opacity-100" />
+                    <span className="absolute bottom-4 left-5 text-xs font-bold px-3 py-1.5 rounded-full bg-blue-600/90 backdrop-blur-sm text-white border border-white/20">
+                      {item.location}
+                    </span>
+                  </div>
+                  <div className="p-7 flex flex-col justify-between flex-1">
+                    <div>
+                      <h3 className="font-bold text-xl text-slate-800 mb-3" style={{ fontFamily: "var(--font-display)" }}>
+                        {item.title}
+                      </h3>
+                      <p className="text-slate-500 text-sm leading-relaxed font-medium">{item.desc}</p>
+                    </div>
                   </div>
                 </div>
-              </div>
-            ))}
+              );
+            })}
           </div>
           
           {/* Company Portfolio Image Section */}
