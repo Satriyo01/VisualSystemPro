@@ -16,7 +16,7 @@ const EQUIPMENT = [
     name: "LED Videotron P2.6",
     category: "Video",
     desc: "Kualitas Indoor Premium. Visual sangat tajam dan jernih, sangat cocok untuk event indoor, rapat, dan eksibisi jarak pandang dekat.",
-    images: [`${import.meta.env.BASE_URL}led p2,6 ind.jpeg`],
+    images: [`${import.meta.env.BASE_URL}led-p26-ind.jpeg`],
     pricing: [{ duration: "Sewa Harian per m²", price: "Hubungi Kami", desc: "Kualitas Indoor Premium, termasuk setup." }]
   },
   {
@@ -24,7 +24,7 @@ const EQUIPMENT = [
     name: "LED Videotron P2.9",
     category: "Video",
     desc: "Outdoor High Definition. Menawarkan kecerahan tinggi dan ketahanan untuk berbagai kondisi event outdoor.",
-    images: [`${import.meta.env.BASE_URL}led p2,9 outdor.jpeg`],
+    images: [`${import.meta.env.BASE_URL}led-p29-outdoor.jpeg`],
     pricing: [{ duration: "Sewa Harian per m²", price: "Hubungi Kami", desc: "Outdoor High Definition." }]
   },
   {
@@ -32,7 +32,7 @@ const EQUIPMENT = [
     name: "LED Videotron P3.9 Outdoor",
     category: "Video",
     desc: "Solusi layar tangguh untuk event panggung besar, festival, dan konser di luar ruangan yang tahan segala cuaca.",
-    images: [`${import.meta.env.BASE_URL}led p3,9 outdor.jpeg`],
+    images: [`${import.meta.env.BASE_URL}led-p39-outdoor.jpeg`],
     pricing: [{ duration: "Sewa Harian per m²", price: "Hubungi Kami", desc: "Tahan panas dan hujan, visibilitas tinggi." }]
   },
   {
@@ -40,7 +40,7 @@ const EQUIPMENT = [
     name: "LED Videotron P3.9 Indoor",
     category: "Video",
     desc: "Visual tajam untuk kebutuhan panggung indoor, pernikahan, dan presentasi perusahaan berskala besar.",
-    images: [`${import.meta.env.BASE_URL}led p39.jpeg`],
+    images: [`${import.meta.env.BASE_URL}led-p39.jpeg`],
     pricing: [{ duration: "Sewa Harian per m²", price: "Hubungi Kami", desc: "Kualitas visual maksimal untuk dalam ruangan." }]
   },
   {
@@ -48,7 +48,7 @@ const EQUIPMENT = [
     name: "LED Screen Multi-purpose",
     category: "Video",
     desc: "Layar LED serbaguna yang bisa dikonfigurasi ukurannya sesuai dengan berbagai kebutuhan panggung.",
-    images: [`${import.meta.env.BASE_URL}led screen.jpeg`],
+    images: [`${import.meta.env.BASE_URL}led-screen.jpeg`],
     pricing: [{ duration: "Custom Size", price: "Hubungi Kami", desc: "Disesuaikan dengan ukuran venue Anda." }]
   },
   {
@@ -73,9 +73,9 @@ const REASONS = [
 const EVENT_TESTIMONIALS = [
   { title: "Pementasan Seni Indoor", location: "Event Indoor", image: `${import.meta.env.BASE_URL}instalasi2.jpeg`, desc: "Instalasi perangkat visual elegan untuk pementasan seni indoor." },
   { title: "Gathering Indoor", location: "Corporate Event", image: `${import.meta.env.BASE_URL}instalasi.jpeg`, desc: "Setup LED Screen untuk acara gathering eksklusif di dalam ruangan." },
-  { title: "Konser Soekarno Fest", location: "Stadion Patriot Bekasi", image: `${import.meta.env.BASE_URL}testi p39 konser.jpeg`, desc: "Support LED Screen P3.9 Outdoor untuk panggung utama berskala stadion." },
-  { title: "Acara Outdoor Panggung 3x10 (30SQM)", location: "Event Outdoor", image: `${import.meta.env.BASE_URL}p39out testi.jpeg`, desc: "Support instalasi LED Screen P3.9 Outdoor yang tahan terhadap kondisi cuaca." },
-  { title: "Pertamina Training and Consulting", location: "Acara Rapat", image: `${import.meta.env.BASE_URL}p26 testi.jpeg`, desc: "Instalasi LED Videotron P2.6 Size 4x2 meter untuk visual rapat yang tajam dan jelas." },
+  { title: "Konser Soekarno Fest", location: "Stadion Patriot Bekasi", image: `${import.meta.env.BASE_URL}testi-p39-konser.jpeg`, desc: "Support LED Screen P3.9 Outdoor untuk panggung utama berskala stadion." },
+  { title: "Acara Outdoor Panggung 3x10 (30SQM)", location: "Event Outdoor", image: `${import.meta.env.BASE_URL}p39out-testi.jpeg`, desc: "Support instalasi LED Screen P3.9 Outdoor yang tahan terhadap kondisi cuaca." },
+  { title: "Pertamina Training and Consulting", location: "Acara Rapat", image: `${import.meta.env.BASE_URL}p26-testi.jpeg`, desc: "Instalasi LED Videotron P2.6 Size 4x2 meter untuk visual rapat yang tajam dan jelas." },
 ];
 
 export default function App() {
@@ -507,7 +507,7 @@ export default function App() {
           </p>
           <div className="relative rounded-[2rem] overflow-hidden shadow-[0_20px_50px_-10px_rgba(0,0,0,0.3)] bg-gray-900 aspect-video max-w-4xl mx-auto border-4 border-white/50">
             <video controls className="w-full h-full object-cover">
-              <source src={`${import.meta.env.BASE_URL}Video compro.mp4`} type="video/mp4" />
+              <source src={`${import.meta.env.BASE_URL}video-compro.mp4`} type="video/mp4" />
               Browser Anda tidak mendukung tag video.
             </video>
           </div>
@@ -596,7 +596,6 @@ export default function App() {
           </p>
           <div className="mt-16 inline-block relative">
             <div className="absolute inset-0 bg-blue-100 blur-2xl opacity-40 rounded-full"></div>
-            {/* max-w-4xl agar gambar sedikit lebih kecil */}
             <img 
               src={`${import.meta.env.BASE_URL}clients.jpeg`} 
               alt="Klien Kami" 
@@ -606,7 +605,7 @@ export default function App() {
         </div>
       </section>
 
-      {/* ─── FOOTER / CONTACT (RE-ADDED MAPS) ─── */}
+      {/* ─── FOOTER / CONTACT ─── */}
       <footer id="footer" className="relative border-t border-slate-200" style={{ background: "var(--color-brand-navy)" }}>
         <div className="grid lg:grid-cols-2" style={{ minHeight: 500 }}>
           
@@ -627,7 +626,6 @@ export default function App() {
 
           {/* CONTACT INFO SECTION */}
           <div className="p-10 lg:p-16 flex flex-col justify-center relative overflow-hidden bg-gradient-to-br from-[#0B0B2A] to-[#11113a]">
-            {/* Decorative background glow */}
             <div className="absolute top-0 right-0 w-64 h-64 bg-blue-600/10 rounded-full blur-3xl"></div>
             
             <p className="mb-3 text-sm tracking-[0.2em] uppercase font-bold text-blue-400 font-display relative z-10">
@@ -652,9 +650,7 @@ export default function App() {
               </div>
             </address>
 
-            {/* Modern Social Icons Row */}
             <div className="flex flex-wrap gap-6 sm:gap-10 relative z-10">
-              {/* Instagram */}
               <a href="https://instagram.com/visualsystem.pro" target="_blank" rel="noopener noreferrer" className="flex flex-col items-center group">
                 <div className="w-16 h-16 rounded-2xl flex items-center justify-center transition-all duration-300 shadow-lg group-hover:-translate-y-1" style={{ background: "linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%)" }}>
                   <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="white" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
@@ -662,7 +658,6 @@ export default function App() {
                 <span className="mt-3 text-sm text-slate-300 font-bold tracking-wide group-hover:text-pink-400 transition">Instagram</span>
               </a>
 
-              {/* WhatsApp */}
               <a href="https://wa.me/6285591157053" target="_blank" rel="noopener noreferrer" className="flex flex-col items-center group">
                 <div className="w-16 h-16 rounded-2xl flex items-center justify-center transition-all duration-300 shadow-lg group-hover:-translate-y-1 bg-[#25D366]">
                   <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="white" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
@@ -670,7 +665,6 @@ export default function App() {
                 <span className="mt-3 text-sm text-slate-300 font-bold tracking-wide group-hover:text-green-400 transition">WhatsApp</span>
               </a>
 
-              {/* Email */}
               <a href="mailto:2vsystem3@gmail.com" target="_blank" rel="noopener noreferrer" className="flex flex-col items-center group">
                 <div className="w-16 h-16 rounded-2xl flex items-center justify-center transition-all duration-300 shadow-lg group-hover:-translate-y-1 bg-[#EA4335]">
                   <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="white" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
@@ -695,14 +689,14 @@ export default function App() {
         </div>
       </footer>
 
-      {/* ─── MODAL HARGA ALAT (TETAP DIPERTAHANKAN) ─── */}
+      {/* ─── MODAL HARGA ALAT ─── */}
       {selectedEquipment && (
         <div 
           className="fixed inset-0 z-50 flex items-center justify-center p-4 transition-all duration-300"
           style={{ background: "rgba(11, 11, 42, 0.6)", backdropFilter: "blur(12px)" }}
         >
           <div 
-            className="bg-white rounded-3xl max-w-3xl w-full max-h-[90vh] overflow-y-auto shadow-2xl relative flex flex-col border border-slate-100 animate-[fadeIn_0.3s_ease-out]"
+            className="bg-white rounded-3xl max-w-3xl w-full max-h-[90vh] overflow-y-auto shadow-2xl relative flex flex-col border border-slate-100"
           >
             <button 
               onClick={() => setSelectedEquipment(null)}
