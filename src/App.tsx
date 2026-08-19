@@ -237,7 +237,7 @@ export default function App() {
       >
         <div className="flex items-center justify-between px-6 py-5" style={{ borderBottom: "1px solid var(--color-border)" }}>
           <div className="flex items-center gap-2.5">
-            <img src="/image.png" alt="Logo Sidebar" className="h-7 w-auto object-contain" />
+            <img src={`${import.meta.env.BASE_URL}image.png`} alt="Logo Sidebar" className="h-7 w-auto object-contain" />
             <span style={{ fontFamily: "var(--font-display)", fontWeight: 800, fontSize: 13, color: "var(--color-brand-navy)", lineHeight: 1.2 }}>
               VISUAL SYSTEM <span style={{ color: "var(--color-brand)" }}>PRO</span>
             </span>
@@ -306,7 +306,7 @@ export default function App() {
 
         {/* Logo beserta Teks Nama Perusahaan */}
         <div className="flex items-center gap-3" style={{ position: "absolute", left: "50%", transform: "translateX(-50%)" }}>
-           <img src="/image.png" alt="Visual System Pro" className="h-9 w-auto object-contain" />
+           <img src={`${import.meta.env.BASE_URL}image.png`} alt="Visual System Pro" className="h-9 w-auto object-contain" />
            <span className="hidden sm:inline-block" style={{ fontFamily: "var(--font-display)", fontWeight: 800, fontSize: 16, color: "var(--color-brand-navy)", letterSpacing: 0.5 }}>
              VISUAL SYSTEM <span style={{ color: "var(--color-brand)" }}>PRO</span>
            </span>
@@ -924,7 +924,7 @@ export default function App() {
           style={{ background: "#050514" }}
         >
           <div className="flex items-center gap-3">
-             <img src="/image.png" alt="Logo" className="h-6 w-auto opacity-70" />
+             <img src={`${import.meta.env.BASE_URL}image.png`} alt="Logo" className="h-6 w-auto opacity-70" />
              <span style={{ fontSize: 14, color: "var(--color-brand-silver)" }}>
                © {new Date().getFullYear()} <span style={{ color: "#fff", fontWeight: 600 }}>Visual System Pro</span>. All rights reserved.
              </span>
