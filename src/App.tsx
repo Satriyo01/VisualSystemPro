@@ -633,7 +633,7 @@ export default function App() {
             DIPERCAYA OLEH <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 to-indigo-500">BERBAGAI PIHAK</span>
           </h2>
           <p className="mt-6 mx-auto max-w-2xl text-slate-600 text-lg leading-relaxed font-medium">
-             Kami bangga telah bekerja sama dengan berbagai institusi pemerintah, perusahaan swasta, dan event organizer ternama di seluruh Indonesia.
+              Kami bangga telah bekerja sama dengan berbagai institusi pemerintah, perusahaan swasta, dan event organizer ternama di seluruh Indonesia.
           </p>
           <div className="mt-16 inline-block relative">
             <div className="absolute inset-0 bg-blue-100 blur-2xl opacity-40 rounded-full"></div>
@@ -719,10 +719,10 @@ export default function App() {
         {/* Bottom bar */}
         <div className="flex flex-wrap items-center justify-between gap-4 px-8 py-6 bg-[#060618] border-t border-white/5">
           <div className="flex items-center gap-4">
-             <img src={`${import.meta.env.BASE_URL}image.png`} alt="Logo" className="h-6 w-auto opacity-60" />
-             <span className="text-sm text-slate-500 font-medium">
-               © {new Date().getFullYear()} <span className="text-slate-300 font-bold">Visual System Pro</span>. All rights reserved.
-             </span>
+              <img src={`${import.meta.env.BASE_URL}image.png`} alt="Logo" className="h-6 w-auto opacity-60" />
+              <span className="text-sm text-slate-500 font-medium">
+                © {new Date().getFullYear()} <span className="text-slate-300 font-bold">Visual System Pro</span>. All rights reserved.
+              </span>
           </div>
           <span className="text-sm text-slate-500 font-medium">
             Premium Audio Visual & Stage Equipment
