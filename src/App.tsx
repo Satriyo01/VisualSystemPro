@@ -12,169 +12,70 @@ const NAV_LINKS = [
 
 const EQUIPMENT = [
   {
-    id: "line-array",
-    name: "Line Array Speaker",
-    category: "Sound System",
-    desc: "Speaker line array profesional daya tinggi untuk event skala besar. Coverage merata hingga 300+ meter.",
-    images: [
-      "https://images.unsplash.com/photo-1598653222000-6b7b7a552625?w=600&h=400&fit=crop&auto=format",
-      "https://images.unsplash.com/photo-1506157786151-b8491531f063?w=600&h=400&fit=crop&auto=format",
-      "https://images.unsplash.com/photo-1459749411175-04bf5292ceea?w=600&h=400&fit=crop&auto=format"
-    ],
-    pricing: [
-      { duration: "Paket 1 Hari (8 Jam)", price: "Rp 3.500.000", desc: "Termasuk setup, teknisi standby, dan kabel standar." },
-      { duration: "Paket 2 Hari (Full Event)", price: "Rp 6.000.000", desc: "Cocok untuk festival atau pameran akhir pekan." },
-      { duration: "Paket Mingguan", price: "Rp 17.500.000", desc: "Solusi hemat untuk event jangka panjang / ekshibisi." }
-    ]
-  },
-  {
-    id: "led-videotron-p3",
-    name: "LED Videotron P3",
+    id: "led-p26",
+    name: "LED Videotron P2.6",
     category: "Video",
-    desc: "Videotron LED modul P3 indoor/outdoor dengan kecerahan 6000 nit. Tampilan tajam di segala kondisi cahaya.",
-    images: [
-      "https://images.unsplash.com/photo-1604355714851-c1d5990e1696?w=600&h=400&fit=crop&auto=format",
-      "https://images.unsplash.com/photo-1614508568879-876f2cde2237?w=600&h=400&fit=crop&auto=format"
-    ],
-    pricing: [
-      { duration: "Sewa per Meter Persegi (1 Hari)", price: "Rp 500.000 / m²", desc: "Minimum order berlaku, termasuk video processor & rigging." },
-      { duration: "Paket Backdrop Panggung (3x4m)", price: "Rp 6.500.000", desc: "Sudah termasuk operator profesional selama acara." }
-    ]
+    desc: "Kualitas Indoor Premium. Visual sangat tajam dan jernih, sangat cocok untuk event indoor, rapat, dan eksibisi jarak pandang dekat.",
+    images: [`${import.meta.env.BASE_URL}led p2,6 ind.jpeg`],
+    pricing: [{ duration: "Sewa Harian per m²", price: "Hubungi Kami", desc: "Kualitas Indoor Premium, termasuk setup." }]
   },
   {
-    id: "moving-head-beam",
-    name: "Moving Head Beam",
-    category: "Lighting",
-    desc: "Moving head beam 230W dengan efek prisma, gobo, dan DMX control untuk atmosfer panggung dramatis.",
-    images: [
-      "https://images.unsplash.com/photo-1459749411175-04bf5292ceea?w=600&h=400&fit=crop&auto=format",
-      "https://images.unsplash.com/photo-1670028514318-0ac718c0590d?w=600&h=400&fit=crop&auto=format"
-    ],
-    pricing: [
-      { duration: "Unit Satuan (1 Hari)", price: "Rp 400.000 / unit", desc: "Minimal penyewaan 4 unit." },
-      { duration: "Paket Lighting Konser (8 Unit + Controller)", price: "Rp 3.000.000", desc: "Termasuk lightingman profesional." }
-    ]
-  },
-  {
-    id: "subwoofer-18",
-    name: "Subwoofer 18\"",
-    category: "Sound System",
-    desc: "Subwoofer 18 inci aktif 2000W RMS. Bass yang dalam dan bertenaga untuk konser, pesta, dan festival.",
-    images: [
-      "https://images.unsplash.com/photo-1506157786151-b8491531f063?w=600&h=400&fit=crop&auto=format"
-    ],
-    pricing: [
-      { duration: "Per Unit / Hari", price: "Rp 350.000", desc: "Suara menggelegar dan bertenaga." }
-    ]
-  },
-  {
-    id: "truss-stage-set",
-    name: "Truss Stage Set",
-    category: "Stage",
-    desc: "Struktur truss aluminium modular untuk rigging lighting, banner, dan backdrop event profesional.",
-    images: [
-      "https://images.unsplash.com/photo-1563841930606-67e2bce48b78?w=600&h=400&fit=crop&auto=format"
-    ],
-    pricing: [
-      { duration: "Per Meter / Event", price: "Rp 150.000 / meter", desc: "Pemasangan aman oleh tim bersertifikat." }
-    ]
-  },
-  {
-    id: "fog-machine",
-    name: "Fog Machine Pro",
-    category: "Efek Khusus",
-    desc: "Mesin kabut profesional 3000W dengan output cepat dan remote DMX. Efek dramatis untuk setiap event.",
-    images: [
-      "https://images.unsplash.com/photo-1515175192010-cf3250992719?w=600&h=400&fit=crop&auto=format"
-    ],
-    pricing: [
-      { duration: "Sewa Harian + Cairan Asap", price: "Rp 500.000", desc: "Termasuk 1 liter cairan asap gratis." }
-    ]
-  },
-  {
-    id: "follow-spot",
-    name: "Follow Spot 2000W",
-    category: "Lighting",
-    desc: "Follow spot 2000W HMI dengan zoom variabel dan filter warna untuk highlight performer di panggung.",
-    images: [
-      "https://images.unsplash.com/photo-1670028514318-0ac718c0590d?w=600&h=400&fit=crop&auto=format"
-    ],
-    pricing: [
-      { duration: "Per Hari + Operator", price: "Rp 1.200.000", desc: "Pencahayaan fokus sempurna untuk bintang tamu." }
-    ]
-  },
-  {
-    id: "videotron-p6-outdoor",
-    name: "LED Videotron P6 Outdoor",
+    id: "led-p29",
+    name: "LED Videotron P2.9",
     category: "Video",
-    desc: "Videotron outdoor P6 tahan cuaca IP65, ideal untuk acara outdoor, pameran, dan stadion.",
-    images: [
-      "https://images.unsplash.com/photo-1614508568879-876f2cde2237?w=600&h=400&fit=crop&auto=format"
-    ],
-    pricing: [
-      { duration: "Sewa Outdoor per m² / Hari", price: "Rp 650.000 / m²", desc: "Tahan panas dan hujan, visibilitas tinggi di siang hari." }
-    ]
+    desc: "Outdoor High Definition. Menawarkan kecerahan tinggi dan ketahanan untuk berbagai kondisi event outdoor.",
+    images: [`${import.meta.env.BASE_URL}led p2,9 outdor.jpeg`],
+    pricing: [{ duration: "Sewa Harian per m²", price: "Hubungi Kami", desc: "Outdoor High Definition." }]
+  },
+  {
+    id: "led-p39-outdoor",
+    name: "LED Videotron P3.9 Outdoor",
+    category: "Video",
+    desc: "Solusi layar tangguh untuk event panggung besar, festival, dan konser di luar ruangan yang tahan segala cuaca.",
+    images: [`${import.meta.env.BASE_URL}led p3,9 outdor.jpeg`],
+    pricing: [{ duration: "Sewa Harian per m²", price: "Hubungi Kami", desc: "Tahan panas dan hujan, visibilitas tinggi." }]
+  },
+  {
+    id: "led-p39-indoor",
+    name: "LED Videotron P3.9 Indoor",
+    category: "Video",
+    desc: "Visual tajam untuk kebutuhan panggung indoor, pernikahan, dan presentasi perusahaan berskala besar.",
+    images: [`${import.meta.env.BASE_URL}led p39.jpeg`],
+    pricing: [{ duration: "Sewa Harian per m²", price: "Hubungi Kami", desc: "Kualitas visual maksimal untuk dalam ruangan." }]
+  },
+  {
+    id: "led-screen",
+    name: "LED Screen Multi-purpose",
+    category: "Video",
+    desc: "Layar LED serbaguna yang bisa dikonfigurasi ukurannya sesuai dengan berbagai kebutuhan panggung.",
+    images: [`${import.meta.env.BASE_URL}led screen.jpeg`],
+    pricing: [{ duration: "Custom Size", price: "Hubungi Kami", desc: "Disesuaikan dengan ukuran venue Anda." }]
+  },
+  {
+    id: "genset",
+    name: "Genset Silent & Open",
+    category: "Power",
+    desc: "Dukungan suplai daya listrik bertenaga, stabil, dan senyap untuk memastikan seluruh kelistrikan event aman tanpa kendala.",
+    images: [`${import.meta.env.BASE_URL}genset.jpeg`],
+    pricing: [{ duration: "Per Shift / Event", price: "Hubungi Kami", desc: "Kapasitas bervariasi, termasuk operator & BBM." }]
   },
 ];
 
 const REASONS = [
-  {
-    icon: "🎯",
-    title: "Pengalaman 10+ Tahun",
-    desc: "Lebih dari satu dekade melayani berbagai event nasional dari konser, pameran, hingga pernikahan VIP.",
-  },
-  {
-    icon: "⚡",
-    title: "Peralatan Standar International",
-    desc: "Semua alat adalah brand internasional tier-1: d&b Audiotechnik, Robe, ROE Visual, dan lainnya.",
-  },
-  {
-    icon: "🛠️",
-    title: "Teknisi Berpengalaman",
-    desc: "Tim teknisi bersertifikat siap mendampingi setup, operasional, hingga teardown di lokasi Anda.",
-  },
-  {
-    icon: "📦",
-    title: "Paket Fleksibel",
-    desc: "Sewa per item atau ambil paket bundling event — kami menyesuaikan dengan kebutuhan dan anggaran.",
-  },
-  {
-    icon: "🚚",
-    title: "Layanan Antar Jemput",
-    desc: "Pengiriman dan pengambilan alat ke seluruh Jabodetabek tanpa biaya tambahan untuk area tertentu.",
-  },
-  {
-    icon: "📞",
-    title: "Support 24/7",
-    desc: "Tim kami siap dihubungi kapan saja — sebelum, selama, dan sesudah event untuk ketenangan Anda.",
-  },
+  { icon: "🎯", title: "Pengalaman 10+ Tahun", desc: "Lebih dari satu dekade melayani berbagai event nasional dari konser, pameran, hingga pernikahan VIP." },
+  { icon: "⚡", title: "Peralatan Standar International", desc: "Semua alat adalah brand internasional tier-1: d&b Audiotechnik, Robe, ROE Visual, dan lainnya." },
+  { icon: "🛠️", title: "Teknisi Berpengalaman", desc: "Tim teknisi bersertifikat siap mendampingi setup, operasional, hingga teardown di lokasi Anda." },
+  { icon: "📦", title: "Paket Fleksibel", desc: "Sewa per item atau ambil paket bundling event — kami menyesuaikan dengan kebutuhan dan anggaran." },
+  { icon: "🚚", title: "Layanan Antar Jemput", desc: "Pengiriman dan pengambilan alat ke seluruh Jabodetabek tanpa biaya tambahan untuk area tertentu." },
+  { icon: "📞", title: "Support 24/7", desc: "Tim kami siap dihubungi kapan saja — sebelum, selama, dan sesudah event untuk ketenangan Anda." },
 ];
 
 const EVENT_TESTIMONIALS = [
-  {
-    title: "Konser Musik Outdoor Nasional",
-    location: "Jakarta International Stadium",
-    image: "https://images.unsplash.com/photo-1470225620780-dba8ba36b745?w=600&h=400&fit=crop&auto=format",
-    desc: "Pemasangan full set Line Array Speaker & LED Videotron P6 untuk panggung utama konser.",
-  },
-  {
-    title: "Gala Dinner Korporat & Pameran",
-    location: "The Ritz-Carlton, Mega Kuningan",
-    image: "https://images.unsplash.com/photo-1511578314322-379afb476865?w=600&h=400&fit=crop&auto=format",
-    desc: "Setup panggung elegan dengan pencahayaan Moving Head Beam dan backdrop Videotron P3.",
-  },
-  {
-    title: "Festival Seni & Panggung Budaya",
-    location: "Jakarta Fair Kemayoran",
-    image: "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?w=600&h=400&fit=crop&auto=format",
-    desc: "Konfigurasi tata suara bertenaga tinggi dan efek khusus Fog Machine.",
-  },
-];
-
-const CLIENTS = [
-  { name: "Dinas Kebudayaan DKI Jakarta", type: "Pemerintah" },
-  { name: "Telkom Indonesia", type: "Korporat" },
-  { name: "Bank Mandiri", type: "Korporat" },
+  { title: "Pementasan Seni Indoor", location: "Event Indoor", image: `${import.meta.env.BASE_URL}instalasi2.jpeg`, desc: "Instalasi perangkat visual elegan untuk pementasan seni indoor." },
+  { title: "Gathering Indoor", location: "Corporate Event", image: `${import.meta.env.BASE_URL}instalasi.jpeg`, desc: "Setup LED Screen untuk acara gathering eksklusif di dalam ruangan." },
+  { title: "Konser Soekarno Fest", location: "Stadion Patriot Bekasi", image: `${import.meta.env.BASE_URL}testi p39 konser.jpeg`, desc: "Support LED Screen P3.9 Outdoor untuk panggung utama berskala stadion." },
+  { title: "Acara Outdoor Panggung 3x10 (30SQM)", location: "Event Outdoor", image: `${import.meta.env.BASE_URL}p39out testi.jpeg`, desc: "Support instalasi LED Screen P3.9 Outdoor yang tahan terhadap kondisi cuaca." },
+  { title: "Pertamina Training and Consulting", location: "Acara Rapat", image: `${import.meta.env.BASE_URL}p26 testi.jpeg`, desc: "Instalasi LED Videotron P2.6 Size 4x2 meter untuk visual rapat yang tajam dan jelas." },
 ];
 
 export default function App() {
@@ -196,7 +97,7 @@ export default function App() {
 
   return (
     <div 
-      className="min-h-screen" 
+      className="min-h-screen selection:bg-blue-200 selection:text-blue-900" 
       style={{ 
         '--color-brand': '#2B4CDB', 
         '--color-brand-dark': '#1A36A8', 
@@ -206,7 +107,7 @@ export default function App() {
         '--color-surface-2': '#F8FAFC', 
         '--color-surface-3': '#F1F5F9', 
         '--color-surface-4': '#E2E8F0', 
-        '--color-text': '#0B0B2A', 
+        '--color-text': '#0F172A', 
         '--color-text-muted': '#64748B', 
         '--color-border': '#E2E8F0', 
         '--font-display': 'Inter, system-ui, sans-serif',
@@ -221,36 +122,36 @@ export default function App() {
         className="fixed inset-0 z-40 transition-all duration-300"
         style={{
           pointerEvents: menuOpen ? "all" : "none",
-          background: menuOpen ? "rgba(11, 11, 42, 0.6)" : "rgba(0,0,0,0)",
-          backdropFilter: menuOpen ? "blur(4px)" : "none",
+          background: menuOpen ? "rgba(11, 11, 42, 0.5)" : "rgba(0,0,0,0)",
+          backdropFilter: menuOpen ? "blur(8px)" : "none",
         }}
         onClick={() => setMenuOpen(false)}
       />
       <aside
-        className="fixed top-0 left-0 h-full z-50 flex flex-col transition-transform duration-300"
+        className="fixed top-0 left-0 h-full z-50 flex flex-col transition-transform duration-500 ease-in-out shadow-2xl"
         style={{
-          width: 280,
-          background: "var(--color-surface)",
+          width: 300,
+          background: "linear-gradient(to bottom, #ffffff, #f8fafc)",
           borderRight: "1px solid var(--color-border)",
           transform: menuOpen ? "translateX(0)" : "translateX(-100%)",
         }}
       >
-        <div className="flex items-center justify-between px-6 py-5" style={{ borderBottom: "1px solid var(--color-border)" }}>
-          <div className="flex items-center gap-2.5">
-            <img src={`${import.meta.env.BASE_URL}image.png`} alt="Logo Sidebar" className="h-7 w-auto object-contain" />
-            <span style={{ fontFamily: "var(--font-display)", fontWeight: 800, fontSize: 13, color: "var(--color-brand-navy)", lineHeight: 1.2 }}>
+        <div className="flex items-center justify-between px-6 py-6" style={{ borderBottom: "1px solid var(--color-border)" }}>
+          <div className="flex items-center gap-3">
+            <img src={`${import.meta.env.BASE_URL}image.png`} alt="Logo Sidebar" className="h-8 w-auto object-contain" />
+            <span style={{ fontFamily: "var(--font-display)", fontWeight: 800, fontSize: 14, color: "var(--color-brand-navy)", lineHeight: 1.2 }}>
               VISUAL SYSTEM <span style={{ color: "var(--color-brand)" }}>PRO</span>
             </span>
           </div>
-          <button onClick={() => setMenuOpen(false)} style={{ color: "var(--color-text-muted)", fontSize: 22, lineHeight: 1 }}>✕</button>
+          <button onClick={() => setMenuOpen(false)} className="text-2xl text-gray-400 hover:text-gray-800 transition-colors">✕</button>
         </div>
-        <nav className="flex flex-col gap-1 p-4 flex-1">
+        <nav className="flex flex-col gap-2 p-5 flex-1">
           {NAV_LINKS.map((l) => (
             <a
               key={l.label}
               href={l.href}
               onClick={() => setMenuOpen(false)}
-              className="rounded-lg px-4 py-3 transition-all duration-150"
+              className="rounded-xl px-4 py-3.5 transition-all duration-300 hover:scale-[1.02] active:scale-95"
               style={{
                 fontFamily: "var(--font-display)",
                 fontWeight: 600,
@@ -259,71 +160,72 @@ export default function App() {
                 textDecoration: "none",
               }}
               onMouseEnter={(e) => {
-                (e.currentTarget as HTMLElement).style.background = "var(--color-surface-3)";
+                (e.currentTarget as HTMLElement).style.background = "linear-gradient(90deg, #eff6ff, #ffffff)";
                 (e.currentTarget as HTMLElement).style.color = "var(--color-brand)";
+                (e.currentTarget as HTMLElement).style.boxShadow = "0 4px 6px -1px rgba(0, 0, 0, 0.05)";
               }}
               onMouseLeave={(e) => {
                 (e.currentTarget as HTMLElement).style.background = "transparent";
                 (e.currentTarget as HTMLElement).style.color = "var(--color-text)";
+                (e.currentTarget as HTMLElement).style.boxShadow = "none";
               }}
             >
               {l.label}
             </a>
           ))}
         </nav>
-        <div className="p-6" style={{ borderTop: "1px solid var(--color-border)" }}>
+        <div className="p-6 bg-slate-50" style={{ borderTop: "1px solid var(--color-border)" }}>
           <p style={{ fontSize: 12, color: "var(--color-text-muted)" }}>© {new Date().getFullYear()} Visual System Pro</p>
         </div>
       </aside>
 
       {/* ─── HEADER ─── */}
       <header
-        className="fixed top-0 left-0 right-0 z-30 flex items-center justify-between px-6 shadow-sm"
+        className="fixed top-0 left-0 right-0 z-30 flex items-center justify-between px-6 transition-all duration-300"
         style={{
-          height: 72,
-          background: "rgba(255, 255, 255, 0.95)",
-          backdropFilter: "blur(12px)",
-          borderBottom: "1px solid var(--color-border)",
+          height: 76,
+          background: "rgba(255, 255, 255, 0.85)",
+          backdropFilter: "blur(16px)",
+          WebkitBackdropFilter: "blur(16px)",
+          borderBottom: "1px solid rgba(226, 232, 240, 0.8)",
+          boxShadow: "0 4px 20px -2px rgba(0, 0, 0, 0.05)",
         }}
       >
         <button
           onClick={() => setMenuOpen(true)}
-          className="flex flex-col gap-[5px] justify-center items-start w-8 h-8 cursor-pointer"
+          className="flex flex-col gap-[5px] justify-center items-start w-10 h-10 cursor-pointer rounded-full hover:bg-gray-100 p-2 transition-colors"
           aria-label="Buka menu"
         >
           {[0, 1, 2].map((i) => (
             <span
               key={i}
-              className="block rounded-full transition-all duration-200"
+              className="block rounded-full transition-all duration-300"
               style={{
                 height: 2.5,
                 background: "var(--color-brand-navy)",
-                width: i === 1 ? 20 : 28,
+                width: i === 1 ? 16 : 24,
               }}
             />
           ))}
         </button>
 
-        {/* Logo beserta Teks Nama Perusahaan */}
         <div className="flex items-center gap-3" style={{ position: "absolute", left: "50%", transform: "translateX(-50%)" }}>
-           <img src={`${import.meta.env.BASE_URL}image.png`} alt="Visual System Pro" className="h-9 w-auto object-contain" />
-           <span className="hidden sm:inline-block" style={{ fontFamily: "var(--font-display)", fontWeight: 800, fontSize: 16, color: "var(--color-brand-navy)", letterSpacing: 0.5 }}>
+           <img src={`${import.meta.env.BASE_URL}image.png`} alt="Visual System Pro" className="h-10 w-auto object-contain drop-shadow-sm" />
+           <span className="hidden sm:inline-block" style={{ fontFamily: "var(--font-display)", fontWeight: 800, fontSize: 17, color: "var(--color-brand-navy)", letterSpacing: 0.5 }}>
              VISUAL SYSTEM <span style={{ color: "var(--color-brand)" }}>PRO</span>
            </span>
         </div>
 
         <a
           href="#footer"
-          className="hidden sm:block rounded px-5 py-2.5 text-sm font-semibold transition-all duration-150 shadow-md"
+          className="hidden sm:block rounded-full px-6 py-2.5 text-sm font-bold transition-all duration-300 shadow-md hover:shadow-xl hover:-translate-y-0.5"
           style={{
             fontFamily: "var(--font-display)",
-            background: "var(--color-brand)",
+            background: "linear-gradient(135deg, var(--color-brand), #4F46E5)",
             color: "#fff",
             textDecoration: "none",
-            fontSize: 13,
+            letterSpacing: 0.5,
           }}
-          onMouseEnter={(e) => { (e.currentTarget as HTMLElement).style.background = "var(--color-brand-dark)"; }}
-          onMouseLeave={(e) => { (e.currentTarget as HTMLElement).style.background = "var(--color-brand)"; }}
         >
           HUBUNGI KAMI
         </a>
@@ -332,70 +234,71 @@ export default function App() {
       {/* ─── HERO ─── */}
       <section
         id="hero"
-        className="relative flex items-center justify-center"
-        style={{ minHeight: "100vh", paddingTop: 72 }}
+        className="relative flex items-center justify-center overflow-hidden"
+        style={{ minHeight: "100vh", paddingTop: 76 }}
       >
         <img
-          src="https://images.unsplash.com/photo-1459749411175-04bf5292ceea?w=1600&h=900&fit=crop&auto=format"
+          src={`${import.meta.env.BASE_URL}logo.jpeg`}
           alt="Event stage with sound and lighting"
-          className="absolute inset-0 w-full h-full object-cover"
+          className="absolute inset-0 w-full h-full object-cover scale-105 animate-[pulse_20s_ease-in-out_infinite_alternate]"
         />
         <div
           className="absolute inset-0"
-          style={{ background: "linear-gradient(to bottom, rgba(11,11,42,0.6) 0%, rgba(11,11,42,0.85) 100%)" }}
+          style={{ background: "linear-gradient(to bottom, rgba(11,11,42,0.7) 0%, rgba(11,11,42,0.9) 100%)" }}
         />
-        <div className="relative z-10 text-center px-6 max-w-4xl mx-auto">
+        <div className="relative z-10 text-center px-6 max-w-5xl mx-auto mt-[-5vh]">
           <p
-            className="inline-block mb-4 px-3 py-1 rounded text-xs tracking-widest"
-            style={{ background: "var(--color-brand)", color: "#fff", fontFamily: "var(--font-display)", fontWeight: 700 }}
+            className="inline-block mb-6 px-4 py-1.5 rounded-full text-xs tracking-widest border border-white/20 shadow-lg backdrop-blur-sm"
+            style={{ background: "rgba(43, 76, 219, 0.4)", color: "#fff", fontFamily: "var(--font-display)", fontWeight: 700 }}
           >
-            EVENT EQUIPMENT RENTAL
+            PREMIUM EVENT EQUIPMENT RENTAL
           </p>
           <h1
-            className="mb-6 text-white"
+            className="mb-8 text-white drop-shadow-2xl"
             style={{
               fontFamily: "var(--font-display)",
-              fontSize: "clamp(2.5rem, 6vw, 5.5rem)",
-              fontWeight: 800,
-              lineHeight: 1.1,
+              fontSize: "clamp(2.5rem, 7vw, 6rem)",
+              fontWeight: 900,
+              lineHeight: 1.05,
+              letterSpacing: "-0.02em"
             }}
           >
             WUJUDKAN EVENT <br/>
-            <span style={{ color: "#3B82F6" }}>SPEKTAKULER</span> BERSAMA KAMI
+            <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-indigo-300">
+              SPEKTAKULER
+            </span> BERSAMA KAMI
           </h1>
           <p
-            className="mb-10 mx-auto max-w-xl"
-            style={{ fontSize: 17, color: "#E2E8F0", lineHeight: 1.7 }}
+            className="mb-12 mx-auto max-w-2xl font-medium"
+            style={{ fontSize: "clamp(1rem, 2vw, 1.15rem)", color: "#E2E8F0", lineHeight: 1.8 }}
           >
-            Penyedia sewa sound system, videotron LED, lighting profesional, dan perlengkapan panggung untuk semua skala event di Indonesia.
+            Penyedia sewa LED Screen, Videotron, dan Genset profesional berspesifikasi tinggi untuk memastikan setiap detik event Anda berjalan sempurna.
           </p>
-          <div className="flex flex-wrap gap-4 justify-center">
+          <div className="flex flex-wrap gap-5 justify-center">
             <a
               href="#catalog"
-              className="rounded px-8 py-4 font-bold transition-all duration-150 shadow-lg"
+              className="rounded-full px-8 py-4 font-bold transition-all duration-300 shadow-[0_10px_40px_-10px_rgba(43,76,219,0.8)] hover:shadow-[0_10px_40px_-5px_rgba(43,76,219,1)] hover:-translate-y-1"
               style={{
                 fontFamily: "var(--font-display)",
                 letterSpacing: 1,
                 fontSize: 14,
-                background: "var(--color-brand)",
+                background: "linear-gradient(135deg, var(--color-brand), #4F46E5)",
                 color: "#fff",
                 textDecoration: "none",
               }}
-              onMouseEnter={(e) => { (e.currentTarget as HTMLElement).style.background = "var(--color-brand-dark)"; }}
-              onMouseLeave={(e) => { (e.currentTarget as HTMLElement).style.background = "var(--color-brand)"; }}
             >
-              LIHAT KATALOG
+              LIHAT KATALOG ALAT
             </a>
             <a
               href="#about"
-              className="rounded px-8 py-4 font-bold transition-all duration-150"
+              className="rounded-full px-8 py-4 font-bold transition-all duration-300 hover:-translate-y-1"
               style={{
                 fontFamily: "var(--font-display)",
                 letterSpacing: 1,
                 fontSize: 14,
-                border: "2px solid #fff",
-                background: "rgba(255,255,255,0.1)",
-                backdropFilter: "blur(4px)",
+                border: "1px solid rgba(255,255,255,0.3)",
+                background: "rgba(255,255,255,0.05)",
+                backdropFilter: "blur(8px)",
                 color: "#fff",
                 textDecoration: "none",
               }}
@@ -404,7 +307,7 @@ export default function App() {
                 (e.currentTarget as HTMLElement).style.color = "var(--color-brand-navy)";
               }}
               onMouseLeave={(e) => {
-                (e.currentTarget as HTMLElement).style.background = "rgba(255,255,255,0.1)";
+                (e.currentTarget as HTMLElement).style.background = "rgba(255,255,255,0.05)";
                 (e.currentTarget as HTMLElement).style.color = "#fff";
               }}
             >
@@ -415,83 +318,81 @@ export default function App() {
 
         {/* Stats bar */}
         <div
-          className="absolute bottom-0 left-0 right-0 z-10 grid grid-cols-3 divide-x"
-          style={{ background: "rgba(255,255,255,0.95)", backdropFilter: "blur(8px)", borderColor: "var(--color-border)", borderTop: "1px solid var(--color-border)" }}
+          className="absolute bottom-0 left-0 right-0 z-10 grid grid-cols-3 divide-x divide-white/10"
+          style={{ background: "rgba(255,255,255,0.9)", backdropFilter: "blur(20px)", borderTop: "1px solid rgba(255,255,255,0.5)" }}
         >
           {[["200+", "Event Sukses"], ["10+", "Tahun Pengalaman"], ["50+", "Unit Peralatan"]].map(([val, lbl]) => (
-            <div key={lbl} className="py-6 flex flex-col items-center">
-              <span style={{ fontFamily: "var(--font-display)", fontSize: 32, fontWeight: 800, color: "var(--color-brand)" }}>{val}</span>
-              <span style={{ fontSize: 13, color: "var(--color-brand-navy)", fontWeight: 600, letterSpacing: 0.5, marginTop: 4 }}>{lbl}</span>
+            <div key={lbl} className="py-8 flex flex-col items-center hover:bg-white/50 transition-colors">
+              <span className="bg-clip-text text-transparent bg-gradient-to-r from-blue-700 to-indigo-600" style={{ fontFamily: "var(--font-display)", fontSize: "clamp(1.8rem, 3vw, 2.2rem)", fontWeight: 900 }}>{val}</span>
+              <span style={{ fontSize: 13, color: "var(--color-brand-navy)", fontWeight: 700, letterSpacing: 0.5, marginTop: 4 }}>{lbl}</span>
             </div>
           ))}
         </div>
       </section>
 
       {/* ─── ABOUT ─── */}
-      <section id="about" className="py-24 px-6" style={{ background: "var(--color-surface)" }}>
-        <div className="max-w-6xl mx-auto grid gap-12 lg:grid-cols-2 items-center">
+      <section id="about" className="py-32 px-6 bg-gradient-to-br from-white via-slate-50 to-blue-50/40 relative overflow-hidden">
+        {/* Decorative blobs */}
+        <div className="absolute top-0 right-0 w-96 h-96 bg-blue-100/50 rounded-full blur-3xl -translate-y-1/2 translate-x-1/3"></div>
+        <div className="absolute bottom-0 left-0 w-96 h-96 bg-indigo-100/50 rounded-full blur-3xl translate-y-1/3 -translate-x-1/3"></div>
+        
+        <div className="max-w-7xl mx-auto grid gap-16 lg:grid-cols-2 items-center relative z-10">
           <div>
-            <p
-              className="mb-3 text-sm tracking-widest uppercase"
-              style={{ fontFamily: "var(--font-display)", color: "var(--color-brand)", fontWeight: 700 }}
-            >
-              Tentang Visual System Pro
-            </p>
+            <div className="inline-flex items-center gap-3 mb-6">
+              <span className="w-12 h-px bg-blue-600"></span>
+              <p className="text-sm tracking-[0.2em] uppercase font-bold text-blue-600 font-display">Tentang Visual System Pro</p>
+            </div>
             <h2
-              className="mb-6"
-              style={{ fontFamily: "var(--font-display)", fontSize: "clamp(2rem, 4vw, 3.2rem)", fontWeight: 800, lineHeight: 1.2, color: "var(--color-brand-navy)" }}
+              className="mb-8 drop-shadow-sm"
+              style={{ fontFamily: "var(--font-display)", fontSize: "clamp(2rem, 4vw, 3.5rem)", fontWeight: 900, lineHeight: 1.15, color: "var(--color-brand-navy)" }}
             >
-              SOLUSI TEKNIS EVENT <span style={{ color: "var(--color-brand)" }}>TERPERCAYA</span>
+              SOLUSI TEKNIS EVENT <br/> <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 to-indigo-500">TERPERCAYA</span>
             </h2>
-            <p className="mb-5" style={{ fontSize: 16, color: "var(--color-text-muted)", lineHeight: 1.8 }}>
-              Visual System Pro adalah perusahaan penyedia jasa sewa perlengkapan audio visual dan panggung profesional yang berbasis di Jakarta. Sejak 2014, kami telah menjadi mitra teknis terpercaya untuk ratusan event — mulai dari konser skala nasional, pameran korporat, gala dinner, hingga pernikahan mewah.
-            </p>
-            <p style={{ fontSize: 16, color: "var(--color-text-muted)", lineHeight: 1.8 }}>
-              Komitmen kami sederhana: setiap event yang kami tangani harus berjalan sempurna secara teknis. Dengan armada peralatan kelas dunia dan tim teknisi berpengalaman, kami hadir dari tahap perencanaan hingga eksekusi akhir — memastikan setiap detik event Anda berkesan.
-            </p>
+            <div className="space-y-6 text-slate-600 text-lg leading-relaxed">
+              <p>
+                Visual System Pro adalah perusahaan penyedia jasa sewa perlengkapan audio visual dan panggung profesional yang berbasis di Jakarta. Sejak 2014, kami telah menjadi mitra teknis terpercaya untuk ratusan event — mulai dari konser skala nasional, pameran korporat, gala dinner, hingga pernikahan mewah.
+              </p>
+              <p className="p-6 bg-white/60 backdrop-blur-md rounded-2xl border border-white shadow-sm font-medium text-slate-700">
+                Komitmen kami sederhana: <strong className="text-blue-700">setiap event yang kami tangani harus berjalan sempurna secara teknis.</strong> Dengan armada peralatan kelas dunia dan tim teknisi berpengalaman, kami hadir dari tahap perencanaan hingga eksekusi akhir.
+              </p>
+            </div>
           </div>
-          <div className="relative">
+          <div className="relative group">
+            <div className="absolute inset-0 bg-gradient-to-tr from-blue-500 to-indigo-500 rounded-3xl transform rotate-3 scale-[1.02] opacity-20 group-hover:rotate-6 transition-transform duration-500"></div>
             <img
-              src="https://images.unsplash.com/photo-1563841930606-67e2bce48b78?w=700&h=520&fit=crop&auto=format"
+              src={`${import.meta.env.BASE_URL}visualsystem.jpeg`}
               alt="Tim Visual System Pro di lapangan event"
-              className="rounded-xl w-full object-cover shadow-xl"
-              style={{ height: 440, border: "4px solid var(--color-surface-2)" }}
+              className="relative rounded-3xl w-full object-cover shadow-2xl border-[6px] border-white z-10 transition-transform duration-500 group-hover:-translate-y-2"
+              style={{ height: 500 }}
             />
           </div>
         </div>
       </section>
 
       {/* ─── WHY US ─── */}
-      <section id="why" className="py-24 px-6" style={{ background: "var(--color-surface-2)" }}>
-        <div className="max-w-6xl mx-auto">
-          <div className="text-center mb-14">
-            <p
-              className="mb-3 text-sm tracking-widest uppercase"
-              style={{ fontFamily: "var(--font-display)", color: "var(--color-brand)", fontWeight: 700 }}
-            >
-              Kenapa Harus Sewa Disini
+      <section id="why" className="py-32 px-6 bg-slate-50 relative">
+        <div className="max-w-7xl mx-auto">
+          <div className="text-center mb-20">
+            <p className="mb-4 text-sm tracking-[0.2em] uppercase font-bold text-blue-600 font-display">
+              Kenapa Memilih Kami
             </p>
-            <h2
-              style={{ fontFamily: "var(--font-display)", fontSize: "clamp(1.8rem, 4vw, 3rem)", fontWeight: 800, color: "var(--color-brand-navy)" }}
-            >
-              KEUNGGULAN YANG <span style={{ color: "var(--color-brand)" }}>MEMBEDAKAN KAMI</span>
+            <h2 style={{ fontFamily: "var(--font-display)", fontSize: "clamp(1.8rem, 4vw, 3.2rem)", fontWeight: 900, color: "var(--color-brand-navy)" }}>
+              KEUNGGULAN YANG <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 to-indigo-500">MEMBEDAKAN KAMI</span>
             </h2>
           </div>
-          <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-            {REASONS.map((r) => (
+          <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
+            {REASONS.map((r, i) => (
               <div
                 key={r.title}
-                className="rounded-xl p-8 transition-all duration-300 group bg-white shadow-sm hover:shadow-xl"
-                style={{ border: "1px solid var(--color-border)" }}
+                className="rounded-3xl p-8 transition-all duration-500 bg-white shadow-[0_4px_20px_-4px_rgba(0,0,0,0.05)] hover:shadow-[0_20px_40px_-10px_rgba(43,76,219,0.15)] hover:-translate-y-2 border border-slate-100"
               >
-                <div className="text-4xl mb-5">{r.icon}</div>
-                <h3
-                  className="mb-3"
-                  style={{ fontFamily: "var(--font-display)", fontSize: 19, fontWeight: 700, color: "var(--color-brand-navy)" }}
-                >
+                <div className="w-16 h-16 rounded-2xl bg-blue-50 flex items-center justify-center text-3xl mb-6 shadow-inner border border-blue-100/50">
+                  {r.icon}
+                </div>
+                <h3 className="mb-3 text-xl font-bold text-slate-800" style={{ fontFamily: "var(--font-display)" }}>
                   {r.title}
                 </h3>
-                <p style={{ fontSize: 15, color: "var(--color-text-muted)", lineHeight: 1.7 }}>{r.desc}</p>
+                <p className="text-slate-500 leading-relaxed font-medium">{r.desc}</p>
               </div>
             ))}
           </div>
@@ -499,38 +400,32 @@ export default function App() {
       </section>
 
       {/* ─── CATALOG / EQUIPMENT ─── */}
-      <section id="catalog" className="py-24" style={{ background: "var(--color-surface)" }}>
-        <div className="max-w-6xl mx-auto px-6 mb-12">
-          <div className="flex items-end justify-between flex-wrap gap-6">
+      <section id="catalog" className="py-32 bg-white relative">
+        <div className="absolute top-0 w-full h-px bg-gradient-to-r from-transparent via-gray-200 to-transparent"></div>
+        <div className="max-w-[90rem] mx-auto px-6 mb-16">
+          <div className="flex flex-col md:flex-row md:items-end justify-between gap-8">
             <div>
-              <p
-                className="mb-3 text-sm tracking-widest uppercase"
-                style={{ fontFamily: "var(--font-display)", color: "var(--color-brand)", fontWeight: 700 }}
-              >
-                Katalog Alat
+              <p className="mb-4 text-sm tracking-[0.2em] uppercase font-bold text-blue-600 font-display">
+                Katalog Alat 2026
               </p>
-              <h2
-                style={{ fontFamily: "var(--font-display)", fontSize: "clamp(1.8rem, 4vw, 3rem)", fontWeight: 800, color: "var(--color-brand-navy)" }}
-              >
-                PERALATAN <span style={{ color: "var(--color-brand)" }}>PROFESIONAL</span>
+              <h2 style={{ fontFamily: "var(--font-display)", fontSize: "clamp(2rem, 4vw, 3.5rem)", fontWeight: 900, color: "var(--color-brand-navy)", lineHeight: 1.1 }}>
+                PERALATAN <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 to-indigo-500">PROFESIONAL</span>
               </h2>
             </div>
             <div className="flex gap-4">
               <button
                 onClick={() => scrollSlider("left")}
-                className="w-12 h-12 rounded-full flex items-center justify-center transition-all duration-150 bg-white hover:bg-blue-50 cursor-pointer"
-                style={{ border: "2px solid var(--color-brand)", color: "var(--color-brand)" }}
+                className="w-14 h-14 rounded-full flex items-center justify-center transition-all duration-300 bg-white hover:bg-blue-600 hover:text-white text-blue-600 shadow-[0_4px_15px_-3px_rgba(0,0,0,0.1)] border border-blue-100"
                 aria-label="Geser kiri"
               >
-                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M15 18l-6-6 6-6"/></svg>
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"><path d="M15 18l-6-6 6-6"/></svg>
               </button>
               <button
                 onClick={() => scrollSlider("right")}
-                className="w-12 h-12 rounded-full flex items-center justify-center transition-all duration-150 bg-white hover:bg-blue-50 cursor-pointer"
-                style={{ border: "2px solid var(--color-brand)", color: "var(--color-brand)" }}
+                className="w-14 h-14 rounded-full flex items-center justify-center transition-all duration-300 bg-white hover:bg-blue-600 hover:text-white text-blue-600 shadow-[0_4px_15px_-3px_rgba(0,0,0,0.1)] border border-blue-100"
                 aria-label="Geser kanan"
               >
-                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M9 18l6-6-6-6"/></svg>
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"><path d="M9 18l6-6-6-6"/></svg>
               </button>
             </div>
           </div>
@@ -539,58 +434,58 @@ export default function App() {
         {/* Slider */}
         <div
           ref={sliderRef}
-          className="flex gap-6 overflow-x-auto pb-8 pt-2"
-          style={{ paddingLeft: "max(1.5rem, calc((100vw - 72rem) / 2))", paddingRight: "1.5rem", scrollbarWidth: "none", scrollSnapType: "x mandatory" }}
+          className="flex gap-8 overflow-x-auto pb-12 pt-4"
+          style={{ paddingLeft: "max(1.5rem, calc((100vw - 90rem) / 2))", paddingRight: "1.5rem", scrollbarWidth: "none", scrollSnapType: "x mandatory" }}
         >
           {EQUIPMENT.map((eq) => (
             <div
               key={eq.name}
-              className="flex-none rounded-2xl overflow-hidden group transition-all duration-300 bg-white shadow-md hover:shadow-xl flex flex-col justify-between"
-              style={{ width: 320, border: "1px solid var(--color-border)", scrollSnapAlign: "start" }}
+              className="flex-none rounded-[2rem] overflow-hidden group transition-all duration-500 bg-white shadow-[0_8px_30px_-5px_rgba(0,0,0,0.08)] hover:shadow-[0_20px_50px_-10px_rgba(43,76,219,0.2)] flex flex-col justify-between border border-gray-100"
+              style={{ width: 340, scrollSnapAlign: "start" }}
             >
               <div>
-                <div className="relative overflow-hidden" style={{ height: 220, background: "var(--color-surface-3)" }}>
+                <div className="relative overflow-hidden" style={{ height: 240, background: "var(--color-surface-3)" }}>
                   <img
                     src={eq.images[0]}
                     alt={eq.name}
                     className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
                   />
+                  <div className="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent opacity-60"></div>
                   <span
-                    className="absolute top-4 left-4 px-3 py-1.5 rounded-full text-xs shadow-md"
-                    style={{ background: "var(--color-brand)", color: "#fff", fontFamily: "var(--font-display)", fontWeight: 700, letterSpacing: 0.5 }}
+                    className="absolute top-5 left-5 px-4 py-1.5 rounded-full text-xs shadow-lg backdrop-blur-md"
+                    style={{ background: "rgba(255,255,255,0.9)", color: "var(--color-brand-navy)", fontFamily: "var(--font-display)", fontWeight: 800, letterSpacing: 0.5 }}
                   >
                     {eq.category}
                   </span>
                 </div>
-                <div className="p-6">
-                  <h3
-                    className="mb-3"
-                    style={{ fontFamily: "var(--font-display)", fontSize: 20, fontWeight: 700, color: "var(--color-brand-navy)" }}
-                  >
+                <div className="p-7">
+                  <h3 className="mb-3 text-2xl font-bold text-slate-800" style={{ fontFamily: "var(--font-display)" }}>
                     {eq.name}
                   </h3>
-                  <p style={{ fontSize: 14, color: "var(--color-text-muted)", lineHeight: 1.7 }}>{eq.desc}</p>
+                  <p className="text-slate-500 font-medium leading-relaxed">{eq.desc}</p>
                 </div>
               </div>
-              <div className="p-6 pt-0">
+              <div className="p-7 pt-0">
                 <button
                   onClick={() => handleOpenDetail(eq)}
-                  className="w-full py-3 rounded-lg text-sm font-bold transition-all duration-150 cursor-pointer"
+                  className="w-full py-3.5 rounded-xl text-sm font-bold transition-all duration-300"
                   style={{
                     fontFamily: "var(--font-display)",
-                    background: "var(--color-surface-2)",
+                    background: "var(--color-surface-3)",
                     color: "var(--color-brand-navy)",
                   }}
                   onMouseEnter={(e) => {
                     (e.currentTarget as HTMLElement).style.background = "var(--color-brand)";
                     (e.currentTarget as HTMLElement).style.color = "#fff";
+                    (e.currentTarget as HTMLElement).style.boxShadow = "0 10px 25px -5px rgba(43,76,219,0.4)";
                   }}
                   onMouseLeave={(e) => {
-                    (e.currentTarget as HTMLElement).style.background = "var(--color-surface-2)";
+                    (e.currentTarget as HTMLElement).style.background = "var(--color-surface-3)";
                     (e.currentTarget as HTMLElement).style.color = "var(--color-brand-navy)";
+                    (e.currentTarget as HTMLElement).style.boxShadow = "none";
                   }}
                 >
-                  INFO HARGA
+                  CEK INFO & HARGA
                 </button>
               </div>
             </div>
@@ -598,342 +493,271 @@ export default function App() {
         </div>
       </section>
 
-      {/* ─── MODAL / HALAMAN DETAIL ALAT & HARGA ─── */}
-      {selectedEquipment && (
-        <div 
-          className="fixed inset-0 z-50 flex items-center justify-center p-4"
-          style={{ background: "rgba(11, 11, 42, 0.75)", backdropFilter: "blur(6px)" }}
-        >
-          <div 
-            className="bg-white rounded-2xl max-w-3xl w-full max-h-[90vh] overflow-y-auto shadow-2xl relative flex flex-col"
-            style={{ border: "1px solid var(--color-border)" }}
-          >
-            {/* Tombol Tutup */}
-            <button 
-              onClick={() => setSelectedEquipment(null)}
-              className="absolute top-4 right-4 z-10 w-10 h-10 rounded-full flex items-center justify-center bg-gray-100 hover:bg-gray-200 text-gray-700 font-bold cursor-pointer transition"
-            >
-              ✕
-            </button>
-
-            {/* Bagian Slider Gambar di Modal */}
-            <div className="p-6 pb-0">
-              <span className="inline-block px-3 py-1 rounded-full text-xs font-bold mb-3" style={{ background: "var(--color-brand)", color: "#fff" }}>
-                {selectedEquipment.category}
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-extrabold" style={{ fontFamily: "var(--font-display)", color: "var(--color-brand-navy)" }}>
-                {selectedEquipment.name}
-              </h2>
-              <p className="text-sm text-gray-500 mt-1 mb-4">{selectedEquipment.desc}</p>
-
-              {/* Main Image Slider View */}
-              <div className="relative rounded-xl overflow-hidden bg-gray-900 h-64 sm:h-80 shadow-inner flex items-center justify-center">
-                <img 
-                  src={selectedEquipment.images[activeImgIndex]} 
-                  alt={selectedEquipment.name}
-                  className="w-full h-full object-cover transition-all duration-300"
-                />
-                
-                {selectedEquipment.images.length > 1 && (
-                  <div className="absolute inset-x-4 top-1/2 -translate-y-1/2 flex justify-between">
-                    <button 
-                      onClick={() => setActiveImgIndex((prev) => (prev === 0 ? selectedEquipment.images.length - 1 : prev - 1))}
-                      className="w-9 h-9 rounded-full bg-black/60 text-white flex items-center justify-center hover:bg-black transition cursor-pointer"
-                    >
-                      ‹
-                    </button>
-                    <button 
-                      onClick={() => setActiveImgIndex((prev) => (prev === selectedEquipment.images.length - 1 ? 0 : prev + 1))}
-                      className="w-9 h-9 rounded-full bg-black/60 text-white flex items-center justify-center hover:bg-black transition cursor-pointer"
-                    >
-                      ›
-                    </button>
-                  </div>
-                )}
-              </div>
-
-              {/* Thumbnail Selector */}
-              {selectedEquipment.images.length > 1 && (
-                <div className="flex gap-2 mt-3 overflow-x-auto pb-2">
-                  {selectedEquipment.images.map((img, idx) => (
-                    <button
-                      key={idx}
-                      onClick={() => setActiveImgIndex(idx)}
-                      className={`w-16 h-12 rounded-lg overflow-hidden border-2 cursor-pointer transition ${activeImgIndex === idx ? 'border-blue-600 scale-105' : 'border-transparent opacity-70'}`}
-                    >
-                      <img src={img} alt="thumbnail" className="w-full h-full object-cover" />
-                    </button>
-                  ))}
-                </div>
-              )}
-            </div>
-
-            {/* Tabel Harga */}
-            <div className="p-6">
-              <h3 className="font-bold text-lg mb-3" style={{ color: "var(--color-brand-navy)", fontFamily: "var(--font-display)" }}>
-                Daftar Tabel Harga & Paket Sewa
-              </h3>
-              <div className="overflow-x-auto border rounded-xl" style={{ borderColor: "var(--color-border)" }}>
-                <table className="w-full text-left border-collapse">
-                  <thead>
-                    <tr style={{ background: "var(--color-surface-2)", borderBottom: "1px solid var(--color-border)" }}>
-                      <th className="p-3 text-xs font-bold uppercase tracking-wider text-gray-600">Durasi / Paket</th>
-                      <th className="p-3 text-xs font-bold uppercase tracking-wider text-gray-600">Harga Estimasi</th>
-                      <th className="p-3 text-xs font-bold uppercase tracking-wider text-gray-600">Keterangan</th>
-                    </tr>
-                  </thead>
-                  <tbody className="divide-y divide-gray-100 text-sm">
-                    {selectedEquipment.pricing.map((p, idx) => (
-                      <tr key={idx} className="hover:bg-blue-50/50 transition">
-                        <td className="p-3 font-semibold text-gray-800">{p.duration}</td>
-                        <td className="p-3 font-bold text-blue-600">{p.price}</td>
-                        <td className="p-3 text-gray-500">{p.desc}</td>
-                      </tr>
-                    ))}
-                  </tbody>
-                </table>
-              </div>
-
-              <div className="mt-6 flex flex-wrap justify-end gap-3">
-                <button
-                  onClick={() => setSelectedEquipment(null)}
-                  className="px-5 py-2.5 rounded-lg border text-sm font-semibold text-gray-600 hover:bg-gray-100 transition cursor-pointer"
-                >
-                  Tutup
-                </button>
-                <a
-                  href="https://wa.me/6285591157053"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="px-6 py-2.5 rounded-lg text-sm font-bold text-white transition shadow-md cursor-pointer"
-                  style={{ background: "#25D366" }}
-                >
-                  Pesan via WhatsApp
-                </a>
-              </div>
-            </div>
+      {/* ─── VIDEO PROMO ─── */}
+      <section className="py-32 px-6 bg-gradient-to-b from-slate-50 to-blue-50/50 relative overflow-hidden">
+        <div className="max-w-5xl mx-auto text-center relative z-10">
+          <p className="mb-4 text-sm tracking-[0.2em] uppercase font-bold text-blue-600 font-display">
+            Profil Perusahaan
+          </p>
+          <h2 className="mb-6" style={{ fontFamily: "var(--font-display)", fontSize: "clamp(2rem, 4vw, 3.5rem)", fontWeight: 900, color: "var(--color-brand-navy)", lineHeight: 1.1 }}>
+            DOKUMENTASI VISUAL & <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 to-indigo-500">LAYANAN KAMI</span>
+          </h2>
+          <p className="max-w-2xl mx-auto mb-14 text-slate-600 text-lg leading-relaxed">
+            Saksikan dedikasi, kualitas instalasi, dan profesionalitas tim Visual System Pro dalam menghadirkan pengalaman visual terbaik di berbagai skala event.
+          </p>
+          <div className="relative rounded-[2rem] overflow-hidden shadow-[0_20px_50px_-10px_rgba(0,0,0,0.3)] bg-gray-900 aspect-video max-w-4xl mx-auto border-4 border-white/50">
+            <video controls className="w-full h-full object-cover">
+              <source src={`${import.meta.env.BASE_URL}Video compro.mp4`} type="video/mp4" />
+              Browser Anda tidak mendukung tag video.
+            </video>
           </div>
         </div>
-      )}
+      </section>
 
       {/* ─── TESTIMONIALS / GALERI DOKUMENTASI EVENT ─── */}
-      <section id="testimonials" className="py-24 px-6" style={{ background: "var(--color-surface)" }}>
-        <div className="max-w-6xl mx-auto">
-          <div className="text-center mb-14">
-            <p
-              className="mb-3 text-sm tracking-widest uppercase"
-              style={{ fontFamily: "var(--font-display)", color: "var(--color-brand)", fontWeight: 700 }}
-            >
-              Dokumentasi Testimoni
+      <section id="testimonials" className="py-32 px-6 bg-white relative">
+        <div className="max-w-7xl mx-auto">
+          <div className="text-center mb-20">
+            <p className="mb-4 text-sm tracking-[0.2em] uppercase font-bold text-blue-600 font-display">
+              Dokumentasi Event
             </p>
-            <h2
-              style={{ fontFamily: "var(--font-display)", fontSize: "clamp(1.8rem, 4vw, 3rem)", fontWeight: 800, color: "var(--color-brand-navy)" }}
-            >
-              FOTO INSTALASI ALAT <span style={{ color: "var(--color-brand)" }}>DI ACARA</span>
+            <h2 style={{ fontFamily: "var(--font-display)", fontSize: "clamp(2rem, 4vw, 3.5rem)", fontWeight: 900, color: "var(--color-brand-navy)", lineHeight: 1.1 }}>
+              GALERI INSTALASI <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 to-indigo-500">DI LAPANGAN</span>
             </h2>
-            <p className="mt-4 mx-auto max-w-xl" style={{ fontSize: 16, color: "var(--color-text-muted)", lineHeight: 1.7 }}>
-              Berikut adalah beberapa contoh instalasi perangkat sound, lighting, dan videotron kami yang terpasang sempurna di berbagai venue acara.
+            <p className="mt-6 mx-auto max-w-2xl text-slate-600 text-lg leading-relaxed font-medium">
+              Bukti nyata dari komitmen kami. Berikut adalah tangkapan layar langsung dari berbagai instalasi perangkat visual kami di venue klien.
             </p>
           </div>
-          <div className="grid gap-8 md:grid-cols-3">
+          <div className="grid gap-10 md:grid-cols-2 lg:grid-cols-3">
             {EVENT_TESTIMONIALS.map((item, idx) => (
               <div 
                 key={idx}
-                className="rounded-2xl overflow-hidden shadow-md bg-white flex flex-col group transition-all duration-300 hover:shadow-xl"
-                style={{ border: "1px solid var(--color-border)" }}
+                className="rounded-3xl overflow-hidden shadow-[0_10px_30px_-10px_rgba(0,0,0,0.1)] bg-white flex flex-col group transition-all duration-500 hover:shadow-[0_20px_40px_-15px_rgba(43,76,219,0.3)] hover:-translate-y-2 border border-slate-100"
               >
-                <div className="relative h-60 overflow-hidden bg-gray-900">
+                <div className="relative h-64 overflow-hidden bg-gray-900">
                   <img 
                     src={item.image} 
                     alt={item.title} 
                     className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
                   />
-                  <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent opacity-80" />
-                  <span className="absolute bottom-3 left-4 text-xs font-semibold px-2.5 py-1 rounded bg-blue-600 text-white">
+                  <div className="absolute inset-0 bg-gradient-to-t from-slate-900/80 via-transparent to-transparent opacity-90 transition-opacity group-hover:opacity-100" />
+                  <span className="absolute bottom-4 left-5 text-xs font-bold px-3 py-1.5 rounded-full bg-blue-600/90 backdrop-blur-sm text-white border border-white/20">
                     {item.location}
                   </span>
                 </div>
-                <div className="p-6 flex flex-col justify-between flex-1">
+                <div className="p-7 flex flex-col justify-between flex-1">
                   <div>
-                    <h3 className="font-bold text-lg text-gray-900 mb-2" style={{ fontFamily: "var(--font-display)" }}>
+                    <h3 className="font-bold text-xl text-slate-800 mb-3" style={{ fontFamily: "var(--font-display)" }}>
                       {item.title}
                     </h3>
-                    <p className="text-gray-600 text-sm leading-relaxed">{item.desc}</p>
+                    <p className="text-slate-500 text-sm leading-relaxed font-medium">{item.desc}</p>
                   </div>
                 </div>
               </div>
             ))}
           </div>
+          
+          {/* Company Portfolio Image Section */}
+          <div className="mt-32 text-center bg-slate-50 rounded-[3rem] p-10 md:p-16 border border-slate-100 shadow-inner relative overflow-hidden">
+            <div className="absolute top-0 right-0 w-64 h-64 bg-blue-100/40 rounded-full blur-3xl -translate-y-1/2 translate-x-1/2"></div>
+            
+            <h3 
+              className="mb-4 relative z-10" 
+              style={{ fontFamily: "var(--font-display)", fontSize: "clamp(1.8rem, 3vw, 2.5rem)", fontWeight: 900, color: "var(--color-brand-navy)" }}
+            >
+              PORTFOLIO & <span className="text-blue-600">TESTIMONI KLIEN</span>
+            </h3>
+            <p className="max-w-3xl mx-auto mb-12 text-slate-600 leading-relaxed text-lg font-medium relative z-10">
+              Kepuasan Anda adalah prioritas utama. Lihat rangkuman dari berbagai testimoni klien mengenai kualitas instalasi LED Screen dan pelayanan teknis tim Visual System Pro.
+            </p>
+            <div className="relative z-10 inline-block">
+              <div className="absolute -inset-4 bg-gradient-to-r from-blue-100 to-indigo-100 rounded-[2.5rem] blur-lg opacity-50"></div>
+              <img 
+                src={`${import.meta.env.BASE_URL}Testimoni.jpeg`} 
+                alt="Company Portfolio Testimoni" 
+                className="relative mx-auto rounded-2xl shadow-xl w-full max-w-4xl object-contain border-4 border-white bg-white" 
+              />
+            </div>
+          </div>
         </div>
       </section>
 
       {/* ─── CLIENTS ─── */}
-      <section id="clients" className="py-24 px-6" style={{ background: "var(--color-surface-2)" }}>
-        <div className="max-w-6xl mx-auto">
-          <div className="text-center mb-14">
-            <p
-              className="mb-3 text-sm tracking-widest uppercase"
-              style={{ fontFamily: "var(--font-display)", color: "var(--color-brand)", fontWeight: 700 }}
-            >
-              Klien & Mitra
-            </p>
-            <h2
-              style={{ fontFamily: "var(--font-display)", fontSize: "clamp(1.8rem, 4vw, 3rem)", fontWeight: 800, color: "var(--color-brand-navy)" }}
-            >
-              DIPERCAYA OLEH <span style={{ color: "var(--color-brand)" }}>BERBAGAI PIHAK</span>
-            </h2>
-            <p className="mt-4 mx-auto max-w-xl" style={{ fontSize: 16, color: "var(--color-text-muted)", lineHeight: 1.7 }}>
-              Kami bangga telah bekerja sama dengan berbagai institusi pemerintah, perusahaan multinasional, dan event organizer ternama di Indonesia.
-            </p>
-          </div>
-          <div className="grid grid-cols-2 sm:grid-cols-3 gap-5 max-w-3xl mx-auto">
-            {CLIENTS.map((c) => (
-              <div
-                key={c.name}
-                className="rounded-xl p-6 text-center transition-all duration-300 bg-white shadow-sm"
-                style={{ border: "1px solid var(--color-border)" }}
-              >
-                <span
-                  className="inline-block mb-3 px-3 py-1 rounded-full text-xs font-bold"
-                  style={{ background: "var(--color-surface-3)", color: "var(--color-brand-silver)", fontFamily: "var(--font-display)" }}
-                >
-                  {c.type}
-                </span>
-                <p style={{ fontSize: 15, fontWeight: 700, color: "var(--color-brand-navy)", lineHeight: 1.4 }}>{c.name}</p>
-              </div>
-            ))}
+      <section id="clients" className="py-32 px-6 bg-gradient-to-b from-white to-blue-50/30">
+        <div className="max-w-7xl mx-auto text-center">
+          <p className="mb-4 text-sm tracking-[0.2em] uppercase font-bold text-blue-600 font-display">
+            Klien & Mitra
+          </p>
+          <h2 style={{ fontFamily: "var(--font-display)", fontSize: "clamp(2rem, 4vw, 3.5rem)", fontWeight: 900, color: "var(--color-brand-navy)" }}>
+            DIPERCAYA OLEH <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 to-indigo-500">BERBAGAI PIHAK</span>
+          </h2>
+          <p className="mt-6 mx-auto max-w-2xl text-slate-600 text-lg leading-relaxed font-medium">
+             Kami bangga telah bekerja sama dengan berbagai institusi pemerintah, perusahaan swasta, dan event organizer ternama di seluruh Indonesia.
+          </p>
+          <div className="mt-16 inline-block relative">
+            <div className="absolute inset-0 bg-blue-100 blur-2xl opacity-40 rounded-full"></div>
+            {/* max-w-4xl agar gambar sedikit lebih kecil */}
+            <img 
+              src={`${import.meta.env.BASE_URL}clients.jpeg`} 
+              alt="Klien Kami" 
+              className="relative mx-auto w-full max-w-4xl rounded-[2rem] shadow-xl object-contain bg-white/60 backdrop-blur-sm p-4 border border-white/60" 
+            />
           </div>
         </div>
       </section>
 
-      {/* ─── FOOTER / CONTACT ─── */}
-      <footer id="footer" style={{ background: "var(--color-surface)", borderTop: "1px solid var(--color-border)" }}>
-        <div className="grid lg:grid-cols-2" style={{ minHeight: 450 }}>
-          {/* Google Maps dengan koordinat presisi Jl. Rawa Bola Raya, Ciracas, Jakarta Timur */}
-          <div className="relative" style={{ minHeight: 320 }}>
+      {/* ─── FOOTER / CONTACT (RE-ADDED MAPS) ─── */}
+      <footer id="footer" className="relative border-t border-slate-200" style={{ background: "var(--color-brand-navy)" }}>
+        <div className="grid lg:grid-cols-2" style={{ minHeight: 500 }}>
+          
+          {/* MAPS SECTION */}
+          <div className="relative bg-slate-800" style={{ minHeight: 350 }}>
             <iframe
               title="Lokasi Visual System Pro"
               src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3965.717142445199!2d106.8732!3d-6.3421!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e69ed03b307452d%3A0x51b8f047547ff57f!2sJl.%20Rawa%20Bola%20Raya%20No.41%2C%20RT.4%2FRW.7%2C%20Klp.%20Dua%20Wetan%2C%20Kec.%20Ciracas%2C%20Kota%20Jakarta%20Timur!5e0!3m2!1sid!2sid!4v1700000000000!5m2!1sid!2sid"
               width="100%"
               height="100%"
-              style={{ border: 0, minHeight: 320 }}
+              className="absolute inset-0 grayscale-[20%] contrast-125 opacity-90 hover:grayscale-0 hover:opacity-100 transition-all duration-700"
+              style={{ border: 0 }}
               allowFullScreen
               loading="lazy"
               referrerPolicy="no-referrer-when-downgrade"
             />
           </div>
 
-          {/* Contact Info dengan detail baru */}
-          <div className="p-10 lg:p-16 flex flex-col justify-center" style={{ background: "var(--color-brand-navy)" }}>
-            <p
-              className="mb-2 text-sm tracking-widest uppercase font-bold"
-              style={{ fontFamily: "var(--font-display)", color: "var(--color-brand-silver)" }}
-            >
+          {/* CONTACT INFO SECTION */}
+          <div className="p-10 lg:p-16 flex flex-col justify-center relative overflow-hidden bg-gradient-to-br from-[#0B0B2A] to-[#11113a]">
+            {/* Decorative background glow */}
+            <div className="absolute top-0 right-0 w-64 h-64 bg-blue-600/10 rounded-full blur-3xl"></div>
+            
+            <p className="mb-3 text-sm tracking-[0.2em] uppercase font-bold text-blue-400 font-display relative z-10">
               Hubungi Kami
             </p>
             <h2
-              className="mb-8"
-              style={{ fontFamily: "var(--font-display)", fontSize: "clamp(2rem, 3vw, 2.8rem)", fontWeight: 800, color: "#fff" }}
+              className="mb-10 text-white relative z-10"
+              style={{ fontFamily: "var(--font-display)", fontSize: "clamp(2rem, 3vw, 2.8rem)", fontWeight: 900 }}
             >
-              SIAP MELAYANI <span style={{ color: "var(--color-brand)" }}>EVENT ANDA</span>
+              SIAP MELAYANI <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-indigo-300">EVENT ANDA</span>
             </h2>
-            <address className="not-italic flex flex-col gap-6">
-              <div className="flex items-start gap-4">
-                <span className="text-2xl mt-0.5">📍</span>
+            
+            <address className="not-italic flex flex-col gap-6 relative z-10 mb-12">
+              <div className="flex items-start gap-5">
+                <div className="w-12 h-12 rounded-full bg-blue-900/50 flex items-center justify-center text-xl border border-blue-700/50 flex-shrink-0">📍</div>
                 <div>
-                  <p style={{ fontSize: 13, color: "var(--color-brand-silver)", marginBottom: 4, fontFamily: "var(--font-display)", fontWeight: 700, letterSpacing: 0.5 }}>ALAMAT KANTOR</p>
-                  <p style={{ fontSize: 15, color: "#fff", lineHeight: 1.6 }}>
+                  <p className="text-xs text-blue-300 mb-1.5 font-bold tracking-widest font-display uppercase">Alamat Kantor</p>
+                  <p className="text-slate-300 leading-relaxed text-base">
                     Jl. Rw. Bola Raya No.41, RT.4/RW.7, Klp. Dua Wetan, Kec. Ciracas, Kota Jakarta Timur, Daerah Khusus Ibukota Jakarta 13730
                   </p>
-                  <a 
-                    href="https://maps.app.goo.gl/e8xDazSgYoMaUa277" 
-                    target="_blank" 
-                    rel="noopener noreferrer"
-                    className="inline-block mt-2 text-xs font-bold underline"
-                    style={{ color: "#3B82F6" }}
-                  >
-                    Buka di Google Maps →
-                  </a>
                 </div>
               </div>
-              {[
-                { icon: "✉️", label: "EMAIL", value: "2vsystem3@gmail.com", href: "mailto:2vsystem3@gmail.com" },
-                { icon: "📱", label: "WHATSAPP", value: "+62 855-9115-7053", href: "https://wa.me/6285591157053" },
-                { icon: "📸", label: "INSTAGRAM", value: "@visualsystem.pro", href: "https://instagram.com/visualsystem.pro" },
-              ].map((c) => (
-                <div key={c.label} className="flex items-center gap-4">
-                  <span className="text-2xl">{c.icon}</span>
-                  <div>
-                    <p style={{ fontSize: 13, color: "var(--color-brand-silver)", marginBottom: 4, fontFamily: "var(--font-display)", fontWeight: 700, letterSpacing: 0.5 }}>{c.label}</p>
-                    <a
-                      href={c.href}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      style={{ fontSize: 16, color: "#fff", textDecoration: "none", fontWeight: 500 }}
-                      onMouseEnter={(e) => ((e.currentTarget as HTMLElement).style.color = "var(--color-brand)")}
-                      onMouseLeave={(e) => ((e.currentTarget as HTMLElement).style.color = "#fff")}
-                    >
-                      {c.value}
-                    </a>
-                  </div>
-                </div>
-              ))}
             </address>
 
-            {/* Social icons row */}
-            <div className="flex gap-4 mt-10">
-              {[
-                { label: "WhatsApp", href: "https://wa.me/6285591157053", bg: "#25D366", char: "WA" },
-                { label: "Instagram", href: "https://instagram.com/visualsystem.pro", bg: "#E1306C", char: "IG" },
-                { label: "Facebook", href: "#", bg: "#1877F2", char: "FB" },
-              ].map((s) => (
-                <a
-                  key={s.label}
-                  href={s.href}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  aria-label={s.label}
-                  className="w-12 h-12 rounded-full flex items-center justify-center transition-all duration-300"
-                  style={{
-                    background: "rgba(255,255,255,0.1)",
-                    color: "#fff",
-                    textDecoration: "none",
-                    fontFamily: "var(--font-display)",
-                    fontWeight: 700,
-                    fontSize: 14,
-                  }}
-                  onMouseEnter={(e) => {
-                    (e.currentTarget as HTMLElement).style.background = s.bg;
-                    (e.currentTarget as HTMLElement).style.transform = "translateY(-3px)";
-                  }}
-                  onMouseLeave={(e) => {
-                    (e.currentTarget as HTMLElement).style.background = "rgba(255,255,255,0.1)";
-                    (e.currentTarget as HTMLElement).style.transform = "translateY(0)";
-                  }}
-                >
-                  {s.char}
-                </a>
-              ))}
+            {/* Modern Social Icons Row */}
+            <div className="flex flex-wrap gap-6 sm:gap-10 relative z-10">
+              {/* Instagram */}
+              <a href="https://instagram.com/visualsystem.pro" target="_blank" rel="noopener noreferrer" className="flex flex-col items-center group">
+                <div className="w-16 h-16 rounded-2xl flex items-center justify-center transition-all duration-300 shadow-lg group-hover:-translate-y-1" style={{ background: "linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%)" }}>
+                  <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="white" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+                </div>
+                <span className="mt-3 text-sm text-slate-300 font-bold tracking-wide group-hover:text-pink-400 transition">Instagram</span>
+              </a>
+
+              {/* WhatsApp */}
+              <a href="https://wa.me/6285591157053" target="_blank" rel="noopener noreferrer" className="flex flex-col items-center group">
+                <div className="w-16 h-16 rounded-2xl flex items-center justify-center transition-all duration-300 shadow-lg group-hover:-translate-y-1 bg-[#25D366]">
+                  <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="white" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                </div>
+                <span className="mt-3 text-sm text-slate-300 font-bold tracking-wide group-hover:text-green-400 transition">WhatsApp</span>
+              </a>
+
+              {/* Email */}
+              <a href="mailto:2vsystem3@gmail.com" target="_blank" rel="noopener noreferrer" className="flex flex-col items-center group">
+                <div className="w-16 h-16 rounded-2xl flex items-center justify-center transition-all duration-300 shadow-lg group-hover:-translate-y-1 bg-[#EA4335]">
+                  <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="white" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                </div>
+                <span className="mt-3 text-sm text-slate-300 font-bold tracking-wide group-hover:text-red-400 transition">Email</span>
+              </a>
             </div>
           </div>
         </div>
 
         {/* Bottom bar */}
-        <div
-          className="flex flex-wrap items-center justify-between gap-4 px-8 py-6"
-          style={{ background: "#050514" }}
-        >
-          <div className="flex items-center gap-3">
-             <img src={`${import.meta.env.BASE_URL}image.png`} alt="Logo" className="h-6 w-auto opacity-70" />
-             <span style={{ fontSize: 14, color: "var(--color-brand-silver)" }}>
-               © {new Date().getFullYear()} <span style={{ color: "#fff", fontWeight: 600 }}>Visual System Pro</span>. All rights reserved.
+        <div className="flex flex-wrap items-center justify-between gap-4 px-8 py-6 bg-[#060618] border-t border-white/5">
+          <div className="flex items-center gap-4">
+             <img src={`${import.meta.env.BASE_URL}image.png`} alt="Logo" className="h-6 w-auto opacity-60" />
+             <span className="text-sm text-slate-500 font-medium">
+               © {new Date().getFullYear()} <span className="text-slate-300 font-bold">Visual System Pro</span>. All rights reserved.
              </span>
           </div>
-          <span style={{ fontSize: 14, color: "var(--color-brand-silver)" }}>
-            Solusi Audio Visual & Stage Equipment Profesional
+          <span className="text-sm text-slate-500 font-medium">
+            Premium Audio Visual & Stage Equipment
           </span>
         </div>
       </footer>
+
+      {/* ─── MODAL HARGA ALAT (TETAP DIPERTAHANKAN) ─── */}
+      {selectedEquipment && (
+        <div 
+          className="fixed inset-0 z-50 flex items-center justify-center p-4 transition-all duration-300"
+          style={{ background: "rgba(11, 11, 42, 0.6)", backdropFilter: "blur(12px)" }}
+        >
+          <div 
+            className="bg-white rounded-3xl max-w-3xl w-full max-h-[90vh] overflow-y-auto shadow-2xl relative flex flex-col border border-slate-100 animate-[fadeIn_0.3s_ease-out]"
+          >
+            <button 
+              onClick={() => setSelectedEquipment(null)}
+              className="absolute top-5 right-5 z-10 w-10 h-10 rounded-full flex items-center justify-center bg-slate-100 hover:bg-slate-200 text-slate-700 font-bold cursor-pointer transition-colors"
+            >
+              ✕
+            </button>
+            <div className="p-8 pb-0">
+              <span className="inline-block px-4 py-1.5 rounded-full text-xs font-bold mb-4 bg-blue-100 text-blue-700">
+                {selectedEquipment.category}
+              </span>
+              <h2 className="text-3xl font-black text-slate-800 mb-2" style={{ fontFamily: "var(--font-display)" }}>
+                {selectedEquipment.name}
+              </h2>
+              <p className="text-slate-500 font-medium mb-6">{selectedEquipment.desc}</p>
+              
+              <div className="relative rounded-2xl overflow-hidden bg-slate-900 h-64 sm:h-80 shadow-inner flex items-center justify-center">
+                <img src={selectedEquipment.images[activeImgIndex]} alt={selectedEquipment.name} className="w-full h-full object-cover"/>
+              </div>
+            </div>
+
+            <div className="p-8">
+              <h3 className="font-bold text-lg mb-4 text-slate-800" style={{ fontFamily: "var(--font-display)" }}>Informasi Sewa</h3>
+              <div className="overflow-x-auto rounded-2xl border border-slate-200 shadow-sm">
+                <table className="w-full text-left border-collapse">
+                  <thead>
+                    <tr className="bg-slate-50 border-b border-slate-200">
+                      <th className="p-4 text-xs font-bold uppercase tracking-wider text-slate-500">Durasi / Paket</th>
+                      <th className="p-4 text-xs font-bold uppercase tracking-wider text-slate-500">Estimasi</th>
+                      <th className="p-4 text-xs font-bold uppercase tracking-wider text-slate-500">Keterangan</th>
+                    </tr>
+                  </thead>
+                  <tbody className="divide-y divide-slate-100 text-sm">
+                    {selectedEquipment.pricing.map((p, idx) => (
+                      <tr key={idx} className="hover:bg-blue-50/50 transition-colors">
+                        <td className="p-4 font-semibold text-slate-700">{p.duration}</td>
+                        <td className="p-4 font-bold text-blue-600">{p.price}</td>
+                        <td className="p-4 text-slate-500 font-medium">{p.desc}</td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+              <div className="mt-8 flex flex-wrap justify-end gap-3">
+                <button onClick={() => setSelectedEquipment(null)} className="px-6 py-3 rounded-xl border border-slate-200 text-sm font-bold text-slate-600 hover:bg-slate-50 transition-colors">
+                  Tutup
+                </button>
+                <a href="https://wa.me/6285591157053" target="_blank" rel="noopener noreferrer" className="px-8 py-3 rounded-xl text-sm font-bold text-white transition-all shadow-lg shadow-green-500/30 hover:shadow-green-500/50 hover:-translate-y-0.5" style={{ background: "#25D366" }}>
+                  Hubungi via WhatsApp
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      )}
     </div>
   );
 }
