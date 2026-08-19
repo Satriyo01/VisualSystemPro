@@ -7,17 +7,17 @@ import siteConfiguration from './.figma/make/site.json'
 
 // Vite config — https://vitejs.dev/config/
 export default defineConfig(({ mode }) => {
-  // .figma/make/deploy-preview passes `--mode development` for cached-preview builds.
   const emitSourcemaps = mode === 'development'
 
   return {
-    base: '/Visual-System-Pro/', // <-- Koma ditambahkan di sini
+    base: '/Visual-System-Pro/', // <--- Pastikan di sini saja barisnya
     build: {
       sourcemap: emitSourcemaps ? 'inline' : false,
       minify: !emitSourcemaps,
     },
-    plugins: [react(),]
-      base: ['/Visual-System-Pro/'tailwindcss(),
+    plugins: [
+      react(),
+      tailwindcss(),
       figmaSiteConfiguration(siteConfiguration),
       figmaErrorOverlayReplay(),
       figmaReactRefreshBoundaryFallback(),
