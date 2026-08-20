@@ -16,7 +16,7 @@ const EQUIPMENT = [
     name: "LED Videotron P2.6",
     category: "Video",
     desc: "Kualitas Indoor Premium. Visual sangat tajam dan jernih, sangat cocok untuk event indoor, rapat, dan eksibisi jarak pandang dekat.",
-    images: ["/Visual-System-Pro/led-p26-ind.jpeg"],
+    images: ["/led-p26-ind.jpeg"],
     pricing: [{ duration: "Sewa Harian per m²", price: "Hubungi Kami", desc: "Kualitas Indoor Premium, termasuk setup." }]
   },
   {
@@ -24,7 +24,7 @@ const EQUIPMENT = [
     name: "LED Videotron P2.9",
     category: "Video",
     desc: "Outdoor High Definition. Menawarkan kecerahan tinggi dan ketahanan untuk berbagai kondisi event outdoor.",
-    images: ["/Visual-System-Pro/led-p29-outdor.jpeg"],
+    images: ["/led-p29-outdor.jpeg"],
     pricing: [{ duration: "Sewa Harian per m²", price: "Hubungi Kami", desc: "Outdoor High Definition." }]
   },
   {
@@ -32,7 +32,7 @@ const EQUIPMENT = [
     name: "LED Videotron P3.9 Outdoor",
     category: "Video",
     desc: "Solusi layar tangguh untuk event panggung besar, festival, dan konser di luar ruangan yang tahan segala cuaca.",
-    images: ["/Visual-System-Pro/led-p39-outdor.jpeg"],
+    images: ["/led-p39-outdor.jpeg"],
     pricing: [{ duration: "Sewa Harian per m²", price: "Hubungi Kami", desc: "Tahan panas dan hujan, visibilitas tinggi." }]
   },
   {
@@ -40,7 +40,7 @@ const EQUIPMENT = [
     name: "LED Videotron P3.9 Indoor",
     category: "Video",
     desc: "Visual tajam untuk kebutuhan panggung indoor, pernikahan, dan presentasi perusahaan berskala besar.",
-    images: ["/Visual-System-Pro/led-p39.jpeg"],
+    images: ["/led-p39.jpeg"],
     pricing: [{ duration: "Sewa Harian per m²", price: "Hubungi Kami", desc: "Kualitas visual maksimal untuk dalam ruangan." }]
   },
   {
@@ -48,7 +48,7 @@ const EQUIPMENT = [
     name: "LED Screen Multi-purpose",
     category: "Video",
     desc: "Layar LED serbaguna yang bisa dikonfigurasi ukurannya sesuai dengan berbagai kebutuhan panggung.",
-    images: ["/Visual-System-Pro/led-screen.jpeg"],
+    images: ["/led-screen.jpeg"],
     pricing: [{ duration: "Custom Size", price: "Hubungi Kami", desc: "Disesuaikan dengan ukuran venue Anda." }]
   },
   {
@@ -56,7 +56,7 @@ const EQUIPMENT = [
     name: "Genset Silent & Open",
     category: "Power",
     desc: "Dukungan suplai daya listrik bertenaga, stabil, dan senyap untuk memastikan seluruh kelistrikan event aman tanpa kendala.",
-    images: ["/Visual-System-Pro/genset.jpeg"],
+    images: ["/genset.jpeg"],
     pricing: [{ duration: "Per Shift / Event", price: "Hubungi Kami", desc: "Kapasitas bervariasi, termasuk operator & BBM." }]
   },
 ];
@@ -71,11 +71,11 @@ const REASONS = [
 ];
 
 const EVENT_TESTIMONIALS = [
-  { title: "Pementasan Seni Indoor", location: "Event Indoor", image: "/Visual-System-Pro/instalasiacara.jpeg", desc: "Instalasi perangkat visual elegan untuk pementasan seni indoor." },
-  { title: "Gathering Indoor", location: "Corporate Event", image: "/Visual-System-Pro/instalasi.jpeg", desc: "Setup LED Screen untuk acara gathering eksklusif di dalam ruangan." },
-  { title: "Konser Soekarno Fest", location: "Stadion Patriot Bekasi", image: "/Visual-System-Pro/testi-p39-konser.jpeg", desc: "Support LED Screen P3.9 Outdoor untuk panggung utama berskala stadion." },
-  { title: "Acara Outdoor Panggung 3x10 (30SQM)", location: "Event Outdoor", image: "/Visual-System-Pro/p39out-testi.jpeg", desc: "Support instalasi LED Screen P3.9 Outdoor yang tahan terhadap kondisi cuaca." },
-  { title: "Pertamina Training and Consulting", location: "Acara Rapat", image: "/Visual-System-Pro/p26-testi.jpeg", desc: "Instalasi LED Videotron P2.6 Size 4x2 meter untuk visual rapat yang tajam dan jelas." },
+  { title: "Pementasan Seni Indoor", location: "Event Indoor", image: "/instalasiacara.jpeg", desc: "Instalasi perangkat visual elegan untuk pementasan seni indoor." },
+  { title: "Gathering Indoor", location: "Corporate Event", image: "/instalasi.jpeg", desc: "Setup LED Screen untuk acara gathering eksklusif di dalam ruangan." },
+  { title: "Konser Soekarno Fest", location: "Stadion Patriot Bekasi", image: "/testi-p39-konser.jpeg", desc: "Support LED Screen P3.9 Outdoor untuk panggung utama berskala stadion." },
+  { title: "Acara Outdoor Panggung 3x10 (30SQM)", location: "Event Outdoor", image: "/p39out-testi.jpeg", desc: "Support instalasi LED Screen P3.9 Outdoor yang tahan terhadap kondisi cuaca." },
+  { title: "Pertamina Training and Consulting", location: "Acara Rapat", image: "/p26-testi.jpeg", desc: "Instalasi LED Videotron P2.6 Size 4x2 meter untuk visual rapat yang tajam dan jelas." },
 ];
 
 export default function App() {
@@ -138,7 +138,7 @@ export default function App() {
       >
         <div className="flex items-center justify-between px-6 py-6" style={{ borderBottom: "1px solid var(--color-border)" }}>
           <div className="flex items-center gap-3">
-            <img src="/Visual-System-Pro/image.png" alt="Logo Sidebar" className="h-8 w-auto object-contain" />
+            <img src="/image.png" alt="Logo Sidebar" className="h-8 w-auto object-contain" />
             <span style={{ fontFamily: "var(--font-display)", fontWeight: 800, fontSize: 14, color: "var(--color-brand-navy)", lineHeight: 1.2 }}>
               VISUAL SYSTEM <span style={{ color: "var(--color-brand)" }}>PRO</span>
             </span>
@@ -210,7 +210,7 @@ export default function App() {
         </button>
 
         <div className="flex items-center gap-3" style={{ position: "absolute", left: "50%", transform: "translateX(-50%)" }}>
-           <img src="/Visual-System-Pro/image.png" alt="Visual System Pro" className="h-10 w-auto object-contain drop-shadow-sm" />
+           <img src="/image.png" alt="Visual System Pro" className="h-10 w-auto object-contain drop-shadow-sm" />
            <span className="hidden sm:inline-block" style={{ fontFamily: "var(--font-display)", fontWeight: 800, fontSize: 17, color: "var(--color-brand-navy)", letterSpacing: 0.5 }}>
              VISUAL SYSTEM <span style={{ color: "var(--color-brand)" }}>PRO</span>
            </span>
@@ -238,7 +238,7 @@ export default function App() {
         style={{ minHeight: "100vh", paddingTop: 76 }}
       >
         <img
-          src="/Visual-System-Pro/logo.jpeg"
+          src="/logo.jpeg"
           alt="Event stage with sound and lighting"
           className="absolute inset-0 w-full h-full object-cover scale-105 animate-[pulse_20s_ease-in-out_infinite_alternate]"
         />
@@ -359,7 +359,7 @@ export default function App() {
           <div className="relative group">
             <div className="absolute inset-0 bg-gradient-to-tr from-blue-500 to-indigo-500 rounded-3xl transform rotate-3 scale-[1.02] opacity-20 group-hover:rotate-6 transition-transform duration-500"></div>
             <img
-              src="/Visual-System-Pro/visualsystem.jpeg"
+              src="/visualsystem.jpeg"
               alt="Tim Visual System Pro di lapangan event"
               className="relative rounded-3xl w-full object-cover shadow-2xl border-[6px] border-white z-10 transition-transform duration-500 group-hover:-translate-y-2"
               style={{ height: 500 }}
@@ -519,7 +519,7 @@ export default function App() {
               
               <div className="relative rounded-2xl overflow-hidden shadow-xl border-2 border-white/20 bg-slate-900 group">
                 <img 
-                  src="/Visual-System-Pro/instalation.jpeg" 
+                  src="/instalation.jpeg" 
                   alt="Panduan Informasi Instalasi LED" 
                   className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
                 />
@@ -543,7 +543,7 @@ export default function App() {
           </p>
           <div className="relative rounded-[2rem] overflow-hidden shadow-[0_20px_50px_-10px_rgba(0,0,0,0.3)] bg-gray-900 aspect-video max-w-4xl mx-auto border-4 border-white/50">
             <video controls className="w-full h-full object-cover">
-              <source src="/Visual-System-Pro/Video-compro.mp4" type="video/mp4" />
+              <source src="/Video-compro.mp4" type="video/mp4" />
               Browser Anda tidak mendukung tag video.
             </video>
           </div>
@@ -614,7 +614,7 @@ export default function App() {
             <div className="relative z-10 inline-block">
               <div className="absolute -inset-4 bg-gradient-to-r from-blue-100 to-indigo-100 rounded-[2.5rem] blur-lg opacity-50"></div>
               <img 
-                src="/Visual-System-Pro/Testimoni.jpeg" 
+                src="/Testimoni.jpeg" 
                 alt="Company Portfolio Testimoni" 
                 className="relative mx-auto rounded-2xl shadow-xl w-full max-w-4xl object-contain border-4 border-white bg-white" 
               />
@@ -638,7 +638,7 @@ export default function App() {
           <div className="mt-16 inline-block relative">
             <div className="absolute inset-0 bg-blue-100 blur-2xl opacity-40 rounded-full"></div>
             <img 
-              src="/Visual-System-Pro/clients.jpeg" 
+              src="/clients.jpeg" 
               alt="Klien Kami" 
               className="relative mx-auto w-full max-w-4xl rounded-[2rem] shadow-xl object-contain bg-white/60 backdrop-blur-sm p-4 border border-white/60" 
             />
@@ -719,7 +719,7 @@ export default function App() {
         {/* Bottom bar */}
         <div className="flex flex-wrap items-center justify-between gap-4 px-8 py-6 bg-[#060618] border-t border-white/5">
           <div className="flex items-center gap-4">
-              <img src="/Visual-System-Pro/image.png" alt="Logo" className="h-6 w-auto opacity-60" />
+              <img src="/image.png" alt="Logo" className="h-6 w-auto opacity-60" />
               <span className="text-sm text-slate-500 font-medium">
                 © {new Date().getFullYear()} <span className="text-slate-300 font-bold">Visual System Pro</span>. All rights reserved.
               </span>
