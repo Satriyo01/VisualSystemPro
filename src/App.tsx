@@ -71,7 +71,7 @@ const REASONS = [
 ];
 
 const EVENT_TESTIMONIALS = [
-  { title: "Pementasan Seni Indoor", location: "Event Indoor", image: "/Visual-System-Pro/instalasi2.jpeg", desc: "Instalasi perangkat visual elegan untuk pementasan seni indoor." },
+  { title: "Pementasan Seni Indoor", location: "Event Indoor", image: "/Visual-System-Pro/instalasiacara.jpeg", desc: "Instalasi perangkat visual elegan untuk pementasan seni indoor." },
   { title: "Gathering Indoor", location: "Corporate Event", image: "/Visual-System-Pro/instalasi.jpeg", desc: "Setup LED Screen untuk acara gathering eksklusif di dalam ruangan." },
   { title: "Konser Soekarno Fest", location: "Stadion Patriot Bekasi", image: "/Visual-System-Pro/testi-p39-konser.jpeg", desc: "Support LED Screen P3.9 Outdoor untuk panggung utama berskala stadion." },
   { title: "Acara Outdoor Panggung 3x10 (30SQM)", location: "Event Outdoor", image: "/Visual-System-Pro/p39out-testi.jpeg", desc: "Support instalasi LED Screen P3.9 Outdoor yang tahan terhadap kondisi cuaca." },
