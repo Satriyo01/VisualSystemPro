@@ -1,5 +1,4 @@
 import React, { useState, useRef } from "react";
-import logoGambar from './logo.jpeg';
 
 const NAV_LINKS = [
   { label: "Beranda", href: "#hero" },
@@ -238,7 +237,11 @@ export default function App() {
         className="relative flex items-center justify-center overflow-hidden"
         style={{ minHeight: "100vh", paddingTop: 76 }}
       >
-        <img src={logoGambar} alt="Event stage" className="absolute inset-0 w-full h-full object-cover scale-105" />
+        <img
+          src="/logo.jpeg"
+          alt="Event stage with sound and lighting"
+          className="absolute inset-0 w-full h-full object-cover scale-105 animate-[pulse_20s_ease-in-out_infinite_alternate]"
+        />
         <div
           className="absolute inset-0"
           style={{ background: "linear-gradient(to bottom, rgba(11,11,42,0.7) 0%, rgba(11,11,42,0.9) 100%)" }}
